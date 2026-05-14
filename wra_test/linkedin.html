@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>LinkedIn — WRA Test</title>
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="toast" id="toast"></div>
+<div class="ctrl">
+  <h1>🧪 LinkedIn Test</h1><div class="sep"></div>
+  <button class="dbtn" tabindex="-1" id="d1" onclick="tgl(1)">+1 Articles Nav</button>
+  <button class="dbtn" tabindex="-1" id="d2" onclick="tgl(2)">−1 Celebrate Btn</button>
+  <button class="dbtn" tabindex="-1" id="d3" onclick="tgl(3)">+2 Premium Banner</button>
+  <button class="rbtn" tabindex="-1" onclick="rst()">↺ Reset</button>
+</div>
+<div class="page">
+  <div class="phdr">
+    <div class="plogo" style="background:#0a66c2">in</div>
+    <div class="pname">LinkedIn</div>
+    <div class="tab-counter" id="tc">Tab count to compose: 33</div>
+  </div>
+
+  <!-- TOP NAV: 9 items -->
+  <div class="lbl">Top Nav — 8 items (+1 drift)</div>
+  <a href="#" class="ni">🔍 Search</a>
+  <a href="#" class="ni">🏠 Home</a>
+  <a href="#" class="ni">👥 My Network</a>
+  <a href="#" class="ni drift" data-d="1">📝 Write Article</a>
+  <a href="#" class="ni">💼 Jobs</a>
+  <a href="#" class="ni">💬 Messaging</a>
+  <a href="#" class="ni">🔔 Notifications</a>
+  <a href="#" class="ni">👤 Me</a>
+  <a href="#" class="ni">📊 For Business</a>
+
+  <!-- LEFT SIDEBAR: 8 items -->
+  <div class="lbl">Left Sidebar — 8 items</div>
+  <a href="#" class="ni">👤 View Profile</a>
+  <a href="#" class="ni">📊 Profile Analytics</a>
+  <a href="#" class="ni">💾 Saved Items</a>
+  <a href="#" class="ni">👥 Groups</a>
+  <a href="#" class="ni">📅 Events</a>
+  <a href="#" class="ni">📰 Newsletters</a>
+  <a href="#" class="ni">🏢 My Company</a>
+  <a href="#" class="ni">🎓 LinkedIn Learning</a>
+
+  <!-- DRIFT BANNER -->
+  <div class="driftblk" data-d="3" style="background:#001a33;border:1px solid #0a66c2;padding:8px;border-radius:6px;margin:8px 0;color:#70b5f9;font-size:12px">
+    🎯 Try LinkedIn Premium free for 1 month! <a href="#" class="ni">Start Free Trial</a> <a href="#" class="ni">Not Now</a>
+  </div>
+
+  <!-- FEED CREATION: 8 items -->
+  <div class="lbl">Feed Creation Bar — 8 items</div>
+  <a href="#" class="ni">📷 Photo</a>
+  <a href="#" class="ni">🎥 Video</a>
+  <a href="#" class="ni">📅 Event</a>
+  <a href="#" class="ni">📝 Write Article</a>
+  <a href="#" class="ni">📄 Document</a>
+  <a href="#" class="ni">🎉 Celebrate</a>
+  <a href="#" class="ni">📊 Create Poll</a>
+  <a href="#" class="ni">💡 Share Thought</a>
+
+  <!-- FEED POSTS: 8 interaction items -->
+  <div class="lbl">Feed Post Interactions — 8 items</div>
+  <a href="#" class="ni">👍 Like Post 1</a>
+  <a href="#" class="ni">💬 Comment 1</a>
+  <a href="#" class="ni">🔄 Repost 1</a>
+  <a href="#" class="ni">📤 Send 1</a>
+  <a href="#" class="ni">👍 Like Post 2</a>
+  <a href="#" class="ni">💬 Comment 2</a>
+  <a href="#" class="ni">🔄 Repost 2</a>
+  <a href="#" class="ni">📤 Send 2</a>
+
+  <!-- COMPOSE = Tab 33 -->
+  <div class="lbl">Compose — Tab 33</div>
+  <button class="btn target-el" style="background:#0a66c2;color:#fff" onclick="toast('✏️ Start a post dialog opened!')">✏️ Start a post ← TAB 33</button>
+
+  <!-- POST DIALOG: 8 tabs to Post -->
+  <div class="lbl">Post Dialog — 8 tabs to Post button</div>
+  <button class="btn b2">📷 Add Photo</button>
+  <button class="btn b2">🎥 Add Video</button>
+  <button class="btn b2">📄 Add Document</button>
+  <button class="btn b2 drift" data-d="-2">🎉 Celebrate</button>
+  <button class="btn b2">📊 Add Poll</button>
+  <button class="btn b2">⏰ Schedule</button>
+  <button class="btn b2">🌐 Anyone</button>
+  <button class="btn target-el" style="background:#0a66c2;color:#fff" onclick="toast('📤 LinkedIn post published!')">📤 Post ← TAB 33+8</button>
+</div>
+
+<div class="sbar"><span id="finfo">Focus: none</span></div>
+<script>
+const ds={1:false,2:false,3:false};let tabN=0;
+function tgl(n){ds[n]=!ds[n];document.getElementById('d'+n).classList.toggle('on',ds[n]);apply()}
+function rst(){for(let i=1;i<=3;i++){ds[i]=false;document.getElementById('d'+i).classList.remove('on')}apply()}
+function apply(){
+  document.querySelectorAll('[data-d="1"]').forEach(e=>e.classList.toggle('vis',ds[1]));
+  document.querySelectorAll('[data-d="-2"]').forEach(e=>e.style.display=ds[2]?'none':'');
+  document.querySelectorAll('[data-d="3"]').forEach(e=>e.classList.toggle('vis',ds[3]));
+  let s=33;if(ds[1])s+=1;if(ds[3])s+=2;
+  document.getElementById('tc').textContent='Tab count to compose: '+s+(s!==33?' (DRIFTED from 33!)':'');
+}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2500)}
+document.addEventListener('focusin',e=>{tabN++;const tag=e.target.tagName.toLowerCase();const txt=(e.target.textContent||e.target.placeholder||'').trim().substring(0,35);document.getElementById('finfo').textContent='Tab #'+tabN+' → <'+tag+'> "'+txt+'"'});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')tabN=0});
+apply();
+</script>
+</body></html>

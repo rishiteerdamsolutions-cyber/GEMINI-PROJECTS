@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desktop app — cusear™</title>
+<meta name="description" content="Get the cusear™ desktop agent for Windows and macOS. Purchase, download, and run website delivery on autopilot.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;0,9..40,800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--gold:#c9a96e;--gold2:#e0bc85;--bg:#050508;--bg2:#0c0c0f;--bg3:#141419;--text:#e8e8e8;--muted:#8a8a94;--border:#222228;--ok:#86efac}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;line-height:1.65;min-height:100vh;
+  background-image:radial-gradient(ellipse 80% 50% at 50% -20%, rgba(201,169,110,0.12), transparent 55%)}
+a{color:var(--gold);text-decoration:none}
+a:hover{opacity:0.9}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 40px;border-bottom:1px solid var(--border);
+  background:rgba(5,5,8,.9);backdrop-filter:blur(12px);position:sticky;top:0;z-index:20}
+.nav-logo{font-size:1.05rem;font-weight:800;color:var(--gold);letter-spacing:-.02em}
+.nav-links a{margin-left:22px;color:var(--muted);font-size:.86rem;font-weight:500}
+.nav-cta{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#0a0a0a;padding:8px 16px;border-radius:8px;font-weight:800;font-size:.8rem;margin-left:16px}
+.page{max-width:800px;margin:0 auto;padding:64px 24px 100px}
+.page-label{color:var(--gold);font-size:.75rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+h1{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;letter-spacing:-.03em;margin-bottom:16px}
+.lead{color:var(--muted);font-size:1.05rem;margin-bottom:40px;max-width:560px}
+.steps{list-style:none;counter-reset:st}
+.steps li{position:relative;padding:24px 0 24px 56px;border-bottom:1px solid var(--border);counter-increment:st}
+.steps li:last-child{border-bottom:none}
+.steps li::before{
+  content:counter(st);position:absolute;left:0;top:24px;width:40px;height:40px;border-radius:12px;
+  background:linear-gradient(180deg,rgba(201,169,110,0.2),rgba(201,169,110,0.08));border:1px solid rgba(201,169,110,0.3);
+  color:var(--gold);font-weight:800;font-size:.9rem;display:flex;align-items:center;justify-content:center
+}
+.steps h2{font-size:1.1rem;font-weight:700;margin-bottom:8px}
+.steps p{color:var(--muted);font-size:.92rem}
+.callout{background:var(--bg3);border:1px solid var(--border);border-radius:16px;padding:28px 24px;margin:40px 0}
+.callout h3{font-size:1rem;margin-bottom:10px}
+.callout p{color:var(--muted);font-size:.9rem;margin-bottom:16px}
+code{background:#0d1117;border:1px solid #30363d;padding:2px 8px;border-radius:6px;font-size:.85rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{background:var(--gold);color:#0a0a0a;padding:12px 22px;border-radius:10px;font-weight:800;font-size:.9rem;display:inline-block}
+.btn.outline{background:transparent;border:1px solid var(--border);color:var(--text);font-weight:600}
+.tip{color:var(--ok);font-size:.82rem;margin-top:12px}
+@media(max-width:640px){nav{padding:12px 20px}.nav-links a{margin-left:12px;font-size:.8rem}.page{padding:48px 18px 80px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">cusear™</a>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="docs.html">API</a>
+    <a href="signup.html" class="nav-cta">Get started</a>
+  </div>
+</nav>
+
+<article class="page">
+  <div class="page-label">Desktop</div>
+  <h1>Get the cusear™ app</h1>
+  <p class="lead">The agent runs on your machine: teach workflows, replay for clients, and keep API keys in your OS keychain. After you pay on the site, you receive download access and any license you need to run the build.</p>
+
+  <ol class="steps">
+    <li>
+      <h2>Choose a product</h2>
+      <p>Start with a <a href="signup.html">free API trial</a> or buy a <a href="pricing.html">credit pack</a> for the hosted API. For the desktop agent alone, complete checkout for the plan that includes the app—payment runs through <strong>Cashfree</strong> (UPI, cards, net banking).</p>
+    </li>
+    <li>
+      <h2>Check your email</h2>
+      <p>We send a receipt and a link to the installer for your platform (Windows and macOS builds). If you use white-label, onboarding email includes your tenant URL and admin token.</p>
+    </li>
+    <li>
+      <h2>Install and open</h2>
+      <p>On first launch, run the one-time setup (<code>python main.py --setup</code> or the built-in wizard) to connect GitHub, Vercel, and AI keys. Trained workflows live under <code>workflows/</code> next to the app.</p>
+    </li>
+    <li>
+      <h2>Build from source (optional)</h2>
+      <p>Developers can clone the repo and run <code>./scripts/build_desktop.sh</code> to produce a one-folder PyInstaller build, or use <code>python desktop.py</code> for the native trainer window.</p>
+    </li>
+  </ol>
+
+  <div class="callout">
+    <h3>Go-live checklist</h3>
+    <p>Before you sell to clients: confirm Cursor (or your IDE path), browser, and WhatsApp notify settings in the trainer; run a dry workflow; then run live on a test client.</p>
+    <div class="btn-row">
+      <a class="btn" href="signup.html">Start checkout</a>
+      <a class="btn outline" href="docs.html#quickstart">Read API quick start</a>
+    </div>
+    <p class="tip">Payment keys are not required to preview this site; when you add Cashfree credentials to the server, checkout becomes live.</p>
+  </div>
+</article>
+
+</body>
+</html>

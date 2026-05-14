@@ -1,0 +1,80 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>X / Twitter — WRA Test</title>
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="toast" id="toast"></div>
+<div class="ctrl">
+  <h1>🧪 X / Twitter Test</h1><div class="sep"></div>
+  <button class="dbtn" tabindex="-1" id="d1" onclick="tgl(1)">+1 Communities</button>
+  <button class="dbtn" tabindex="-1" id="d2" onclick="tgl(2)">−1 Emoji Btn</button>
+  <button class="dbtn" tabindex="-1" id="d3" onclick="tgl(3)">+2 Premium Banner</button>
+  <button class="rbtn" tabindex="-1" onclick="rst()">↺ Reset</button>
+</div>
+<div class="page">
+  <div class="phdr">
+    <div class="plogo" style="background:#1da1f2">𝕏</div>
+    <div class="pname">X / Twitter</div>
+    <div class="tab-counter" id="tc">Tab count to compose: 16</div>
+  </div>
+
+  <!-- SIDE NAV: 10 items + 1 drift -->
+  <div class="lbl">Side Nav — 10 items</div>
+  <a href="#" class="ni">🏠 Home</a>
+  <a href="#" class="ni">🔍 Explore</a>
+  <a href="#" class="ni drift" data-d="1">👥 Communities</a>
+  <a href="#" class="ni">🔔 Notifications</a>
+  <a href="#" class="ni">✉️ Messages</a>
+  <a href="#" class="ni">📑 Lists</a>
+  <a href="#" class="ni">🔖 Bookmarks</a>
+  <a href="#" class="ni">✅ Verified</a>
+  <a href="#" class="ni">👤 Profile</a>
+  <a href="#" class="ni">⚙️ More</a>
+
+  <!-- DRIFT BANNER -->
+  <div class="driftblk" data-d="3" style="background:#1a1a00;border:1px solid #ffd700;padding:8px;border-radius:6px;margin:8px 0;color:#ffd700;font-size:12px">
+    ⭐ Get X Premium for verified badge! <a href="#" class="ni">Subscribe</a> <a href="#" class="ni">Later</a>
+  </div>
+
+  <!-- FEED TABS: 3 items -->
+  <div class="lbl">Feed Tabs — 3 items</div>
+  <a href="#" class="ni">For you</a>
+  <a href="#" class="ni">Following</a>
+  <a href="#" class="ni">Trending</a>
+
+  <!-- COMPOSE: Tab 16 -->
+  <div class="lbl">Compose — Tab 16 (10+3+2 nav items + compose)</div>
+  <a href="#" class="ni">🖼️ Trending Image</a>
+  <a href="#" class="ni">📰 Top News</a>
+  <textarea class="pbox target-el" placeholder="What is happening?! ← TAB 16"></textarea>
+
+  <!-- COMPOSE ACTIONS: 10 tabs to Post -->
+  <div class="lbl">Compose Actions — 10 tabs to Post</div>
+  <button class="btn b2">🖼️ Media</button>
+  <button class="btn b2">GIF</button>
+  <button class="btn b2">📊 Poll</button>
+  <button class="btn b2 drift" data-d="-2">😊 Emoji</button>
+  <button class="btn b2">📅 Schedule</button>
+  <button class="btn b2">📍 Location</button>
+  <button class="btn b2">🧵 Thread</button>
+  <button class="btn b2">👥 Tag People</button>
+  <button class="btn b2">🔒 Everyone can reply</button>
+  <button class="btn target-el" style="background:#1da1f2;color:#fff" onclick="toast('📤 Tweet posted!')">📤 Post ← TAB 16+10</button>
+</div>
+
+<div class="sbar"><span id="finfo">Focus: none</span></div>
+<script>
+const ds={1:false,2:false,3:false};let tabN=0;
+function tgl(n){ds[n]=!ds[n];document.getElementById('d'+n).classList.toggle('on',ds[n]);apply()}
+function rst(){for(let i=1;i<=3;i++){ds[i]=false;document.getElementById('d'+i).classList.remove('on')}apply()}
+function apply(){
+  document.querySelectorAll('[data-d="1"]').forEach(e=>e.classList.toggle('vis',ds[1]));
+  document.querySelectorAll('[data-d="-2"]').forEach(e=>e.style.display=ds[2]?'none':'');
+  document.querySelectorAll('[data-d="3"]').forEach(e=>e.classList.toggle('vis',ds[3]));
+  let s=16;if(ds[1])s+=1;if(ds[3])s+=2;
+  document.getElementById('tc').textContent='Tab count to compose: '+s+(s!==16?' (DRIFTED from 16!)':'');
+}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2500)}
+document.addEventListener('focusin',e=>{tabN++;const tag=e.target.tagName.toLowerCase();const txt=(e.target.textContent||e.target.placeholder||'').trim().substring(0,35);document.getElementById('finfo').textContent='Tab #'+tabN+' → <'+tag+'> "'+txt+'"'});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')tabN=0});
+apply();
+</script>
+</body></html>

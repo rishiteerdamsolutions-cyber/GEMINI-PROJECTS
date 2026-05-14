@@ -1,0 +1,39 @@
+/* Shared styles for all WRA test platform pages */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#e0e0e0;min-height:100vh;padding-bottom:60px}
+
+.ctrl{position:fixed;bottom:0;left:0;right:0;z-index:100;background:linear-gradient(135deg,#1a1a2e,#16213e);border-top:1px solid #333;padding:8px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 -4px 20px rgba(0,0,0,.5)}
+.ctrl h1{font-size:13px;color:#ffd700;letter-spacing:1px}
+.ctrl .sep{width:1px;height:20px;background:#444}
+.dbtn{padding:5px 12px;border-radius:5px;border:1px solid #444;background:#1e1e30;color:#ccc;font-size:11px;cursor:pointer;transition:.2s}
+.dbtn:hover{background:#2a2a45}.dbtn.on{background:#ff4444;border-color:#ff6666;color:#fff}
+.rbtn{padding:5px 12px;border-radius:5px;border:1px solid #4caf50;background:transparent;color:#4caf50;font-size:11px;cursor:pointer;margin-left:auto}
+.rbtn:hover{background:#4caf50;color:#fff}
+
+.page{padding:20px 40px}
+.phdr{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.plogo{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700}
+.pname{font-size:20px;font-weight:700}
+.tab-counter{margin-left:auto;background:#1a1a2e;border:1px solid #333;padding:6px 14px;border-radius:6px;font-size:12px;color:#ffd700;font-weight:600}
+
+.lbl{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#555;margin:16px 0 6px;font-weight:600}
+.ni{display:inline-block;padding:6px 12px;margin:3px;background:#1a1a2e;border:1px solid #333;border-radius:5px;color:#aaa;font-size:12px;cursor:pointer;transition:.2s;text-decoration:none}
+.ni:hover,.ni:focus{background:#2a2a45;color:#fff;border-color:#555;outline:2px solid #ffd700}
+
+.drift{display:none!important}.drift.vis{display:inline-block!important}
+.driftblk{display:none!important}.driftblk.vis{display:block!important}
+
+.pbox{width:100%;min-height:60px;padding:12px;background:#1a1a2e;border:1px solid #333;border-radius:8px;color:#e0e0e0;font-size:13px;font-family:'Inter',sans-serif;resize:vertical;margin:10px 0}
+.pbox:focus{border-color:#ffd700;outline:none;box-shadow:0 0 0 2px rgba(255,215,0,.2)}
+
+.btn{padding:8px 18px;border-radius:6px;border:none;font-size:12px;font-weight:600;cursor:pointer;transition:.2s;margin:3px}
+.btn:focus{outline:2px solid #ffd700;outline-offset:2px}
+.b2{background:#333;color:#ccc}.b2:hover{background:#444}
+
+.sbar{position:fixed;bottom:0;left:0;right:0;background:#0d0d15;border-top:1px solid #333;padding:6px 16px;font-size:10px;color:#888;font-family:monospace}
+
+*:focus{outline:2px solid #ffd700!important;outline-offset:2px}
+.toast{position:fixed;top:52px;right:16px;z-index:200;background:#4caf50;color:#fff;padding:10px 16px;border-radius:6px;font-size:12px;display:none;box-shadow:0 4px 20px rgba(0,0,0,.4)}
+
+.target-el{background:#2a1a00!important;border-color:#ffd700!important;color:#ffd700!important;font-weight:700}

@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>WhatsApp — WRA Test</title>
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="toast" id="toast"></div>
+<div class="ctrl">
+  <h1>🧪 WhatsApp Status Test</h1><div class="sep"></div>
+  <button class="dbtn" tabindex="-1" id="d1" onclick="tgl(1)">+1 Channels</button>
+  <button class="dbtn" tabindex="-1" id="d2" onclick="tgl(2)">−1 Font Btn</button>
+  <button class="dbtn" tabindex="-1" id="d3" onclick="tgl(3)">+2 Voice Status</button>
+  <button class="rbtn" tabindex="-1" onclick="rst()">↺ Reset</button>
+</div>
+<div class="page">
+  <div class="phdr">
+    <div class="plogo" style="background:#25d366">💬</div>
+    <div class="pname">WhatsApp Status</div>
+    <div class="tab-counter" id="tc">Tab count: 1→sidebar, ↓→status, 1+1+1→create, 7→send</div>
+  </div>
+
+  <!-- SIDEBAR NAV: Tab 1 -->
+  <div class="lbl">Sidebar — Tab 1</div>
+  <a href="#" class="ni target-el">💬 Chats ← TAB 1</a>
+
+  <!-- Arrow Down navigates these -->
+  <div class="lbl">Sidebar Options (Arrow Down navigates)</div>
+  <a href="#" class="ni">💬 All Chats</a>
+  <a href="#" class="ni">👤 Unread</a>
+  <a href="#" class="ni">👥 Groups</a>
+  <a href="#" class="ni drift" data-d="1">📢 Channels</a>
+
+  <!-- Status: Tab 1 + Enter -->
+  <div class="lbl">Status — Tab +1, then Enter</div>
+  <button class="btn b2" onclick="toast('🔄 Status page')">🔄 Status ← TAB +1</button>
+
+  <!-- Photo/Text select: Tab 1 + Enter -->
+  <div class="lbl">Status Type — Tab +1, then Enter</div>
+  <button class="btn b2" onclick="toast('📷 Photo selected')">📷 Photo/Video</button>
+
+  <!-- DRIFT BANNER -->
+  <div class="driftblk" data-d="3" style="background:#0a2e1a;border:1px solid #25d366;padding:8px;border-radius:6px;margin:8px 0;color:#81c784;font-size:12px">
+    🎤 NEW: Voice status is here! <a href="#" class="ni">Record</a> <a href="#" class="ni">Skip</a>
+  </div>
+
+  <!-- Text editor: Tab 1 + Enter -->
+  <div class="lbl">Editor — Tab +1, then Enter</div>
+  <button class="btn b2" onclick="toast('✏️ Text editor opened')">✏️ Open Text Editor</button>
+
+  <!-- Caption -->
+  <div class="lbl">Caption Input</div>
+  <textarea class="pbox" placeholder="Type a status update..."></textarea>
+
+  <!-- Status Actions: 7 tabs to Send -->
+  <div class="lbl">Status Actions — 7 tabs to Send</div>
+  <button class="btn b2">😊 Emoji</button>
+  <button class="btn b2">🎨 Background</button>
+  <button class="btn b2 drift" data-d="-2">🔤 Font Style</button>
+  <button class="btn b2">📎 Attach</button>
+  <button class="btn b2">✂️ Trim</button>
+  <button class="btn b2">🔗 Add Link</button>
+  <button class="btn target-el" style="background:#25d366;color:#fff" onclick="toast('📤 Status posted!')">📤 Send ← TAB +7</button>
+
+  <hr style="border-color:#333;margin:30px 0">
+
+  <!-- WHATSAPP MESSAGE SECTION (for completion message flow) -->
+  <div class="lbl" style="color:#25d366">WhatsApp Message Flow (Tab 4 → search)</div>
+  <a href="#" class="ni">💬 Chats Tab</a>
+  <a href="#" class="ni">🔄 Status Tab</a>
+  <a href="#" class="ni">📞 Calls Tab</a>
+  <input type="text" class="pbox target-el" style="min-height:36px" placeholder="🔍 Search or start new chat ← TAB 4">
+
+  <div class="lbl">Message Area</div>
+  <textarea class="pbox" placeholder="Type a message"></textarea>
+  <button class="btn" style="background:#25d366;color:#fff" onclick="toast('📤 Message sent!')">📤 Send Message</button>
+</div>
+
+<div class="sbar"><span id="finfo">Focus: none</span></div>
+<script>
+const ds={1:false,2:false,3:false};let tabN=0;
+function tgl(n){ds[n]=!ds[n];document.getElementById('d'+n).classList.toggle('on',ds[n]);apply()}
+function rst(){for(let i=1;i<=3;i++){ds[i]=false;document.getElementById('d'+i).classList.remove('on')}apply()}
+function apply(){
+  document.querySelectorAll('[data-d="1"]').forEach(e=>e.classList.toggle('vis',ds[1]));
+  document.querySelectorAll('[data-d="-2"]').forEach(e=>e.style.display=ds[2]?'none':'');
+  document.querySelectorAll('[data-d="3"]').forEach(e=>e.classList.toggle('vis',ds[3]));
+  let s='normal';if(ds[1]||ds[2]||ds[3])s='DRIFTED';
+  document.getElementById('tc').textContent='WhatsApp: 1→sidebar, ↓→status, 1+1+1→create, 7→send'+(s==='DRIFTED'?' (DRIFTED!)':'');
+}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2500)}
+document.addEventListener('focusin',e=>{tabN++;const tag=e.target.tagName.toLowerCase();const txt=(e.target.textContent||e.target.placeholder||'').trim().substring(0,35);document.getElementById('finfo').textContent='Tab #'+tabN+' → <'+tag+'> "'+txt+'"'});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')tabN=0});
+apply();
+</script>
+</body></html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>WRA Test Arena — All Platforms</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:60px;padding:40px}
+.card{background:#1a1a2e;border:1px solid #333;border-radius:12px;padding:24px;transition:.2s;cursor:pointer;text-decoration:none;color:#e0e0e0}
+.card:hover{border-color:#ffd700;transform:translateY(-2px);box-shadow:0 8px 30px rgba(255,215,0,.1)}
+.card .logo{width:48px;height:48px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;margin-bottom:12px}
+.card h2{font-size:18px;margin-bottom:6px}
+.card p{font-size:12px;color:#888;line-height:1.5}
+.card .tabs-info{margin-top:12px;padding:8px 12px;background:#0a0a0f;border-radius:6px;font-family:monospace;font-size:11px;color:#ffd700}
+.header{text-align:center;margin-top:60px;padding:20px}
+.header h1{font-size:28px;color:#ffd700;margin-bottom:8px}
+.header p{color:#888;font-size:14px}
+</style>
+</head><body>
+<div class="ctrl"><h1>🧪 WRA Test Arena</h1></div>
+<div class="header">
+  <h1>Platform Test Pages</h1>
+  <p>Each page has the exact tab structure from your real workflows. Toggle drifts to test WRA healing.</p>
+  <p style="color:#555;font-size:11px;margin-top:4px">Press <b>Esc</b> on any page to reset the tab counter. Status bar shows live focus tracking.</p>
+</div>
+<div class="cards">
+  <a href="facebook.html" class="card">
+    <div class="logo" style="background:#1877f2">f</div>
+    <h2>Facebook</h2>
+    <p>Full post flow: nav → sidebar → stories → compose → post dialog → publish</p>
+    <div class="tabs-info">Tab x31 → Compose<br>Tab x9 → Photo option<br>Tab x6 → Confirm<br>Tab x2 → Post button</div>
+  </a>
+  <a href="instagram.html" class="card">
+    <div class="logo" style="background:linear-gradient(135deg,#f09433,#dc2743,#bc1888)">📸</div>
+    <h2>Instagram</h2>
+    <p>Multi-step upload: nav → create → select → crop → filter → settings → caption → share</p>
+    <div class="tabs-info">Tab x8 → Create<br>Tab x1+1 → Selectors<br>Tab x3+8+7 → Edit flow<br>Tab x9 → Share</div>
+  </a>
+  <a href="linkedin.html" class="card">
+    <div class="logo" style="background:#0a66c2">in</div>
+    <h2>LinkedIn</h2>
+    <p>Professional post: nav → sidebar → feed creation → feed posts → compose → post</p>
+    <div class="tabs-info">Tab x33 → Start a post<br>Tab x8 → Post button</div>
+  </a>
+  <a href="twitter.html" class="card">
+    <div class="logo" style="background:#1da1f2">𝕏</div>
+    <h2>X / Twitter</h2>
+    <p>Tweet flow: side nav → feed tabs → compose box → actions → post</p>
+    <div class="tabs-info">Tab x16 → Compose box<br>Tab x10 → Post button</div>
+  </a>
+  <a href="whatsapp.html" class="card">
+    <div class="logo" style="background:#25d366">💬</div>
+    <h2>WhatsApp</h2>
+    <p>Status flow: sidebar → arrow nav → status type → editor → send. Plus message flow.</p>
+    <div class="tabs-info">Tab x1 → Sidebar<br>Arrow ↓ → Status<br>Tab x1+1+1 → Create<br>Tab x7 → Send</div>
+  </a>
+</div>
+</body></html>

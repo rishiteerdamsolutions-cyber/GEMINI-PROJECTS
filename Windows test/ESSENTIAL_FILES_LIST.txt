@@ -1,0 +1,42 @@
+Flat list — “must ship” for local Trainer + workflow replay on Windows
+========================================================================
+
+ROOT FILES
+  Launch_Trainer.bat
+  desktop.py
+  dashboard.py
+  main.py
+  requirements.txt
+  TRAINER.html
+  .env.local.example          → copy to .env.local on Windows and fill keys
+
+ROOT FOLDERS (entire tree)
+  config\
+  execution\
+  teach\
+  vision\
+  security\
+  analytics\
+  ai\
+  updater\
+  agency_api\                 (dashboard may import pieces; keep folder)
+  whitelabel\
+  portal\                     (optional but small; trainer may reference)
+
+RUNTIME (create or copy from Mac)
+  workflows\                  *.json — your automation recipes
+  screenshots\                PNGs named in workflow JSON click steps
+  .env.local                  not included in Drive pack — add locally
+
+OPTIONAL (safe to omit if you delete nothing that imports them)
+  standalone\                 separate tools
+  tests\
+  packaging\
+  templates\
+  agent-builds\
+  build\
+  api\
+
+NOT INCLUDED IN THIS PACK (reinstall on Windows)
+  .venv\                      run: py -3 -m pip install -r requirements.txt
+  .git\

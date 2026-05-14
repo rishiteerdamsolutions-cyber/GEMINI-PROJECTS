@@ -35,6 +35,7 @@ sessions/*.json
 # Local trainer captures / saved workflows (keep out of git by default)
 screenshots/
 workflows/
+trainer_exports/
 
 # OS
 .DS_Store

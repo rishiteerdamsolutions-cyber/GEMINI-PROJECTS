@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WRA Test Arena — Platform Drift Simulator</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a0f;color:#e0e0e0;min-height:100vh}
+
+.ctrl{position:fixed;top:0;left:0;right:0;z-index:100;background:linear-gradient(135deg,#1a1a2e,#16213e);border-bottom:1px solid #333;padding:8px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 4px 20px rgba(0,0,0,.5)}
+.ctrl h1{font-size:13px;color:#ffd700;letter-spacing:1px}
+.ctrl .sep{width:1px;height:20px;background:#444}
+.dbtn{padding:5px 12px;border-radius:5px;border:1px solid #444;background:#1e1e30;color:#ccc;font-size:11px;cursor:pointer;transition:.2s}
+.dbtn:hover{background:#2a2a45}.dbtn.on{background:#ff4444;border-color:#ff6666;color:#fff}
+.rbtn{padding:5px 12px;border-radius:5px;border:1px solid #4caf50;background:transparent;color:#4caf50;font-size:11px;cursor:pointer;margin-left:auto}
+.rbtn:hover{background:#4caf50;color:#fff}
+
+.tabs{margin-top:44px;display:flex;background:#111;border-bottom:1px solid #333}
+.tab{padding:10px 20px;cursor:pointer;font-size:12px;font-weight:500;color:#888;border-bottom:2px solid transparent;transition:.2s}
+.tab:hover{color:#fff}.tab.act{color:#ffd700;border-bottom-color:#ffd700}
+
+.plat{display:none;padding:30px 40px}.plat.act{display:block}
+.phdr{display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.plogo{width:36px;height:36px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:700}
+.pname{font-size:20px;font-weight:700}
+
+.lbl{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#555;margin:16px 0 6px;font-weight:600}
+.ni{display:inline-block;padding:6px 12px;margin:3px;background:#1a1a2e;border:1px solid #333;border-radius:5px;color:#aaa;font-size:12px;cursor:pointer;transition:.2s;text-decoration:none}
+.ni:hover,.ni:focus{background:#2a2a45;color:#fff;border-color:#555;outline:2px solid #ffd700}
+.drift{display:none}.drift.vis{display:inline-block}
+.driftblk{display:none}.driftblk.vis{display:block}
+
+.pbox{width:100%;min-height:80px;padding:12px;background:#1a1a2e;border:1px solid #333;border-radius:8px;color:#e0e0e0;font-size:13px;font-family:'Inter',sans-serif;resize:vertical;margin:10px 0}
+.pbox:focus{border-color:#ffd700;outline:none;box-shadow:0 0 0 2px rgba(255,215,0,.2)}
+
+.btn{padding:8px 18px;border-radius:6px;border:none;font-size:12px;font-weight:600;cursor:pointer;transition:.2s;margin:3px}
+.btn:focus{outline:2px solid #ffd700;outline-offset:2px}
+.b2{background:#333;color:#ccc}.b2:hover{background:#444}
+
+.sbar{position:fixed;bottom:0;left:0;right:0;background:#0d0d15;border-top:1px solid #333;padding:6px 16px;font-size:10px;color:#888;font-family:monospace}
+.sbar .dc{color:#ff4444;font-weight:600}
+
+*:focus{outline:2px solid #ffd700!important;outline-offset:2px}
+
+.toast{position:fixed;top:52px;right:16px;z-index:200;background:#4caf50;color:#fff;padding:10px 16px;border-radius:6px;font-size:12px;display:none;box-shadow:0 4px 20px rgba(0,0,0,.4)}
+</style>
+</head>
+<body>
+<div class="toast" id="toast"></div>
+
+<div class="ctrl">
+  <h1>🧪 WRA Test Arena</h1><div class="sep"></div>
+  <button class="dbtn" id="d1" onclick="tgl(1)">+1 Nav Link</button>
+  <button class="dbtn" id="d2" onclick="tgl(2)">−1 Action Btn</button>
+  <button class="dbtn" id="d3" onclick="tgl(3)">+2 Banner</button>
+  <button class="rbtn" onclick="rst()">↺ Reset</button>
+</div>
+
+<div class="tabs">
+  <div class="tab act" onclick="sw('fb',this)">Facebook (31 tabs)</div>
+  <div class="tab" onclick="sw('ig',this)">Instagram (8 tabs)</div>
+  <div class="tab" onclick="sw('li',this)">LinkedIn (33 tabs)</div>
+  <div class="tab" onclick="sw('tw',this)">X / Twitter (16 tabs)</div>
+  <div class="tab" onclick="sw('wa',this)">WhatsApp (7 tabs)</div>
+</div>
+
+<!-- ══ FACEBOOK — 31 tabs to compose ══ -->
+<div class="plat act" id="p-fb">
+  <div class="phdr"><div class="plogo" style="background:#1877f2">f</div><div class="pname">Facebook</div></div>
+  <div class="lbl">Top Nav (7 items)</div>
+  <a href="#" class="ni">🏠 Home</a><a href="#" class="ni">👥 Friends</a><a href="#" class="ni">📺 Watch</a>
+  <a href="#" class="ni drift" data-d="1">🎬 Reels</a>
+  <a href="#" class="ni">🏪 Market</a><a href="#" class="ni">🎮 Gaming</a><a href="#" class="ni">🔔 Notif</a>
+  <div class="lbl">Account Bar (4 items)</div>
+  <a href="#" class="ni">➕ Create</a><a href="#" class="ni">💬 Messenger</a><a href="#" class="ni">🔽 Menu</a><a href="#" class="ni">👤 Profile</a>
+  <div class="lbl">Left Sidebar (8 items)</div>
+  <a href="#" class="ni">📰 News Feed</a><a href="#" class="ni">👥 Groups</a><a href="#" class="ni">🎬 Reels</a><a href="#" class="ni">📅 Events</a>
+  <a href="#" class="ni">💾 Saved</a><a href="#" class="ni">📄 Pages</a><a href="#" class="ni">🎮 Games</a><a href="#" class="ni">🛍️ Offers</a>
+  <div class="driftblk" data-d="3" style="background:#2a1a00;border:1px solid #ff9800;padding:8px;border-radius:6px;margin:8px 0;color:#ffcc80;font-size:12px">
+    ⚠️ Try our new AI features! <a href="#" class="ni">Try Now</a> <a href="#" class="ni">Dismiss</a>
+  </div>
+  <div class="lbl">Stories Bar (6 items)</div>
+  <a href="#" class="ni">➕ Add Story</a><a href="#" class="ni">🟢 Alice</a><a href="#" class="ni">🔵 Bob</a><a href="#" class="ni">🟡 Carol</a><a href="#" class="ni">🟣 Dave</a><a href="#" class="ni">🔴 Eve</a>
+  <div class="lbl">Feed Actions (6 items → Tab 31 = Compose)</div>
+  <a href="#" class="ni">📷 Photo</a><a href="#" class="ni">🎥 Live</a><a href="#" class="ni">😊 Feeling</a><a href="#" class="ni">📍 Check in</a><a href="#" class="ni">🏷️ Tag</a>
+  <button class="btn" style="background:#1877f2;color:#fff" onclick="toast('✏️ Compose opened!')">✏️ What's on your mind?</button>
+  <div class="lbl">Post Actions (after compose — 9 tabs to Photo, 6 to Audience, 2 to Post)</div>
+  <button class="btn b2">📷 Photo</button><button class="btn b2">🎥 Video</button><button class="btn b2">😊 Feeling</button>
+  <button class="btn b2 drift" data-d="-2">📊 Poll</button>
+  <button class="btn b2">📍 Location</button><button class="btn b2">🏷️ Tag</button><button class="btn b2">⏰ Schedule</button><button class="btn b2">🌐 Audience</button><button class="btn b2">👁️ Preview</button>
+  <div class="lbl">Final (2 tabs)</div>
+  <button class="btn b2">💾 Draft</button>
+  <button class="btn" style="background:#1877f2;color:#fff" onclick="toast('📤 Facebook post published!')">📤 Post</button>
+</div>
+
+<!-- ══ INSTAGRAM — 8 tabs to Create ══ -->
+<div class="plat" id="p-ig">
+  <div class="phdr"><div class="plogo" style="background:linear-gradient(135deg,#f09433,#dc2743,#bc1888)">📸</div><div class="pname">Instagram</div></div>
+  <div class="lbl">Side Nav (8 items → Tab 8 = Create)</div>
+  <a href="#" class="ni">🏠 Home</a><a href="#" class="ni">🔍 Search</a><a href="#" class="ni">🧭 Explore</a>
+  <a href="#" class="ni drift" data-d="1">🧵 Threads</a>
+  <a href="#" class="ni">🎬 Reels</a><a href="#" class="ni">💬 Messages</a><a href="#" class="ni">🔔 Notif</a>
+  <button class="btn" style="background:linear-gradient(135deg,#f09433,#dc2743);color:#fff" onclick="toast('➕ Create dialog opened!')">➕ Create</button>
+  <div class="lbl">Create Dialog — Select (1 tab)</div>
+  <button class="btn b2">📱 Select from device</button>
+  <div class="lbl">Create Dialog — Source (1 tab)</div>
+  <button class="btn b2">📂 Open</button>
+  <div class="driftblk" data-d="3" style="background:#1a0a2e;border:1px solid #9c27b0;padding:8px;border-radius:6px;margin:8px 0;color:#ce93d8;font-size:12px">
+    ✨ Share to Threads too! <a href="#" class="ni">Enable</a> <a href="#" class="ni">Skip</a>
+  </div>
+  <div class="lbl">Upload flow (3+8+7+2+5 tabs through dialogs)</div>
+  <button class="btn b2">⬅️ Back</button><button class="btn b2">🔲 Crop</button><button class="btn b2">➡️ Next</button>
+  <button class="btn b2">🎨 Filter 1</button><button class="btn b2">🎨 Filter 2</button><button class="btn b2">🎨 Filter 3</button><button class="btn b2">✨ Brightness</button><button class="btn b2">🔲 Contrast</button><button class="btn b2">🌡️ Warmth</button><button class="btn b2">💧 Saturation</button><button class="btn b2">➡️ Next</button>
+  <button class="btn b2">📍 Location</button><button class="btn b2">🏷️ Tag</button><button class="btn b2">Alt Text</button><button class="btn b2">🔔 Reminders</button><button class="btn b2">♿ A11y</button><button class="btn b2 drift" data-d="-2">💰 Paid</button><button class="btn b2">⚙️ Settings</button>
+  <div class="lbl">Caption (5 tabs to reach)</div>
+  <a href="#" class="ni">😊 Emoji</a><a href="#" class="ni">#️⃣ Tags</a><a href="#" class="ni">👤 Mention</a><a href="#" class="ni">📍 Add Location</a>
+  <textarea class="pbox" placeholder="Write a caption..."></textarea>
+  <div class="lbl">Share (9 tabs)</div>
+  <button class="btn b2">FB</button><button class="btn b2">Twitter</button><button class="btn b2">Tumblr</button><button class="btn b2">🔗 Copy</button>
+  <button class="btn b2">⚙️ Advanced</button><button class="btn b2">💬 Comments</button><button class="btn b2">👁️ Likes</button><button class="btn b2">📊 Insights</button>
+  <button class="btn" style="background:linear-gradient(135deg,#f09433,#dc2743);color:#fff" onclick="toast('📸 Instagram shared!')">📤 Share</button>
+  <div class="lbl">Post-share (1 tab)</div>
+  <button class="btn b2" onclick="toast('✅ Done!')">✅ Done</button>
+</div>
+
+<!-- ══ LINKEDIN — 33 tabs to compose ══ -->
+<div class="plat" id="p-li">
+  <div class="phdr"><div class="plogo" style="background:#0a66c2">in</div><div class="pname">LinkedIn</div></div>
+  <div class="lbl">Top Nav (9 items)</div>
+  <a href="#" class="ni">🔍 Search</a><a href="#" class="ni">🏠 Home</a><a href="#" class="ni">👥 Network</a>
+  <a href="#" class="ni drift" data-d="1">📝 Articles</a>
+  <a href="#" class="ni">💼 Jobs</a><a href="#" class="ni">💬 Messaging</a><a href="#" class="ni">🔔 Notifications</a><a href="#" class="ni">👤 Me</a><a href="#" class="ni">📊 Business</a>
+  <div class="lbl">Left Sidebar (8 items)</div>
+  <a href="#" class="ni">👤 View Profile</a><a href="#" class="ni">📊 Analytics</a><a href="#" class="ni">💾 Saved</a><a href="#" class="ni">👥 Groups</a>
+  <a href="#" class="ni">📅 Events</a><a href="#" class="ni">📰 Newsletter</a><a href="#" class="ni">🏢 Company</a><a href="#" class="ni">🎓 Learning</a>
+  <div class="driftblk" data-d="3" style="background:#001a33;border:1px solid #0a66c2;padding:8px;border-radius:6px;margin:8px 0;color:#70b5f9;font-size:12px">
+    🎯 Try LinkedIn Premium! <a href="#" class="ni">Try Free</a> <a href="#" class="ni">Not Now</a>
+  </div>
+  <div class="lbl">Feed Actions (8 items)</div>
+  <a href="#" class="ni">📷 Photo</a><a href="#" class="ni">🎥 Video</a><a href="#" class="ni">📅 Event</a><a href="#" class="ni">📝 Article</a>
+  <a href="#" class="ni">📄 Document</a><a href="#" class="ni">🎉 Celebrate</a><a href="#" class="ni">📊 Poll</a><a href="#" class="ni">💡 Thought</a>
+  <div class="lbl">Feed Posts (8 items — interactions on first post)</div>
+  <a href="#" class="ni">👍 Like</a><a href="#" class="ni">💬 Comment</a><a href="#" class="ni">🔄 Repost</a><a href="#" class="ni">📤 Send</a>
+  <a href="#" class="ni">👍 Like</a><a href="#" class="ni">💬 Comment</a><a href="#" class="ni">🔄 Repost</a><a href="#" class="ni">📤 Send</a>
+  <div class="lbl">Compose (Tab 33)</div>
+  <button class="btn" style="background:#0a66c2;color:#fff" onclick="toast('✏️ Start a post opened!')">✏️ Start a post</button>
+  <div class="lbl">Post Dialog (8 tabs to Post button)</div>
+  <button class="btn b2">📷 Photo</button><button class="btn b2">🎥 Video</button><button class="btn b2">📄 Doc</button>
+  <button class="btn b2 drift" data-d="-2">🎉 Celebrate</button>
+  <button class="btn b2">📊 Poll</button><button class="btn b2">⏰ Schedule</button><button class="btn b2">🌐 Anyone</button>
+  <button class="btn" style="background:#0a66c2;color:#fff" onclick="toast('📤 LinkedIn posted!')">📤 Post</button>
+</div>
+
+<!-- ══ X/TWITTER — 16 tabs to compose ══ -->
+<div class="plat" id="p-tw">
+  <div class="phdr"><div class="plogo" style="background:#1da1f2">𝕏</div><div class="pname">X / Twitter</div></div>
+  <div class="lbl">Side Nav (10 items)</div>
+  <a href="#" class="ni">🏠 Home</a><a href="#" class="ni">🔍 Explore</a>
+  <a href="#" class="ni drift" data-d="1">👥 Communities</a>
+  <a href="#" class="ni">🔔 Notifications</a><a href="#" class="ni">✉️ Messages</a><a href="#" class="ni">📑 Lists</a>
+  <a href="#" class="ni">🔖 Bookmarks</a><a href="#" class="ni">✅ Verified</a><a href="#" class="ni">👤 Profile</a><a href="#" class="ni">⚙️ Settings</a>
+  <div class="driftblk" data-d="3" style="background:#1a1a00;border:1px solid #ffd700;padding:8px;border-radius:6px;margin:8px 0;color:#ffd700;font-size:12px">
+    ⭐ Get X Premium! <a href="#" class="ni">Subscribe</a> <a href="#" class="ni">Later</a>
+  </div>
+  <div class="lbl">Feed Tabs (3 items)</div>
+  <a href="#" class="ni">For You</a><a href="#" class="ni">Following</a><a href="#" class="ni">Trending</a>
+  <div class="lbl">Compose (Tab 16)</div>
+  <textarea class="pbox" placeholder="What is happening?!"></textarea>
+  <div class="lbl">Compose Actions (10 tabs to Post)</div>
+  <button class="btn b2">🖼️ Media</button><button class="btn b2">📊 Poll</button>
+  <button class="btn b2 drift" data-d="-2">😊 Emoji</button>
+  <button class="btn b2">📅 Schedule</button><button class="btn b2">📍 Location</button>
+  <button class="btn b2">🧵 Thread</button><button class="btn b2">👥 Tag</button><button class="btn b2">🔒 Audience</button><button class="btn b2">💬 Replies</button>
+  <button class="btn" style="background:#1da1f2;color:#fff" onclick="toast('📤 Tweet posted!')">📤 Post</button>
+</div>
+
+<!-- ══ WHATSAPP — 7 tabs to send ══ -->
+<div class="plat" id="p-wa">
+  <div class="phdr"><div class="plogo" style="background:#25d366">💬</div><div class="pname">WhatsApp Status</div></div>
+  <div class="lbl">Top Nav (1 tab → sidebar)</div>
+  <a href="#" class="ni">💬 Chats</a>
+  <div class="lbl">Sidebar Tabs (Arrow Down navigates)</div>
+  <a href="#" class="ni">💬 All</a><a href="#" class="ni">👤 Unread</a><a href="#" class="ni">👥 Groups</a>
+  <a href="#" class="ni drift" data-d="1">📢 Channels</a>
+  <div class="lbl">Status section (1 tab + enter)</div>
+  <button class="btn b2" onclick="toast('📊 Status page opened')">🔄 Status</button>
+  <div class="lbl">Status type (1 tab + enter)</div>
+  <button class="btn b2" onclick="toast('📷 Photo status')">📷 Photo</button>
+  <button class="btn b2" onclick="toast('✏️ Text status')">✏️ Text</button>
+  <div class="driftblk" data-d="3" style="background:#0a2e1a;border:1px solid #25d366;padding:8px;border-radius:6px;margin:8px 0;color:#81c784;font-size:12px">
+    🆕 Voice status now available! <a href="#" class="ni">Try</a> <a href="#" class="ni">Skip</a>
+  </div>
+  <div class="lbl">Caption</div>
+  <textarea class="pbox" placeholder="Type a status update..."></textarea>
+  <div class="lbl">Status Actions (7 tabs to Send)</div>
+  <button class="btn b2">😊 Emoji</button><button class="btn b2">🎨 BG Color</button>
+  <button class="btn b2 drift" data-d="-2">🔤 Font</button>
+  <button class="btn b2">📎 Attach</button><button class="btn b2">✂️ Trim</button><button class="btn b2">🔗 Link</button>
+  <button class="btn" style="background:#25d366;color:#fff" onclick="toast('📤 Status posted!')">📤 Send</button>
+</div>
+
+<div class="sbar">
+  Drifts: <span class="dc" id="dcnt">0</span> |
+  Shift: <span id="sinfo">0</span> |
+  <span id="finfo">Focus: none</span>
+</div>
+
+<script>
+const ds={1:false,2:false,3:false};
+function tgl(n){ds[n]=!ds[n];document.getElementById('d'+n).classList.toggle('on',ds[n]);apply()}
+function rst(){for(let i=1;i<=3;i++){ds[i]=false;document.getElementById('d'+i).classList.remove('on')}apply();toast('Reset ↺')}
+function apply(){
+  document.querySelectorAll('[data-d="1"]').forEach(e=>{e.classList.toggle('vis',ds[1]);e.style.display=ds[1]?'inline-block':'none'});
+  document.querySelectorAll('[data-d="-2"]').forEach(e=>e.style.display=ds[2]?'none':'');
+  document.querySelectorAll('[data-d="3"]').forEach(e=>{e.classList.toggle('vis',ds[3]);e.style.display=ds[3]?'block':'none'});
+  let s=0;if(ds[1])s+=1;if(ds[2])s-=1;if(ds[3])s+=2;
+  document.getElementById('dcnt').textContent=Object.values(ds).filter(v=>v).length;
+  document.getElementById('sinfo').textContent=(s>0?'+':'')+s+' elements';
+}
+function sw(id,el){
+  document.querySelectorAll('.plat').forEach(p=>p.classList.remove('act'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('act'));
+  document.getElementById('p-'+id).classList.add('act');el.classList.add('act');
+}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2500)}
+document.addEventListener('focusin',e=>{
+  const tag=e.target.tagName.toLowerCase();
+  const txt=(e.target.textContent||e.target.placeholder||'').trim().substring(0,30);
+  document.getElementById('finfo').textContent='Focus: <'+tag+'> "'+txt+'"';
+});
+apply();
+</script>
+</body>
+</html>

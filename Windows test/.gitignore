@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/.pyinstaller_dist/
+build/.pyinstaller_work/
+build/.pyarmor_obfuscated/
+*.spec
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+*.env
+config/config_cache.json
+license.key
+.license_grace
+
+# Encrypted workflow distributions
+dist/
+
+# Logs and sessions
+logs/
+sessions/*.json
+
+# Local trainer captures / saved workflows (keep out of git by default)
+screenshots/
+workflows/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Vercel build output (copied from portal/ on deploy)
+/public/

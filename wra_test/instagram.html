@@ -1,0 +1,112 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Instagram — WRA Test</title>
+<link rel="stylesheet" href="shared.css">
+</head><body>
+<div class="toast" id="toast"></div>
+<div class="ctrl">
+  <h1>🧪 Instagram Test</h1><div class="sep"></div>
+  <button class="dbtn" tabindex="-1" id="d1" onclick="tgl(1)">+1 Threads Nav</button>
+  <button class="dbtn" tabindex="-1" id="d2" onclick="tgl(2)">−1 Paid Btn</button>
+  <button class="dbtn" tabindex="-1" id="d3" onclick="tgl(3)">+2 Threads Banner</button>
+  <button class="rbtn" tabindex="-1" onclick="rst()">↺ Reset</button>
+</div>
+<div class="page">
+  <div class="phdr">
+    <div class="plogo" style="background:linear-gradient(135deg,#f09433,#dc2743,#bc1888)">📸</div>
+    <div class="pname">Instagram</div>
+    <div class="tab-counter" id="tc">Tab count to Create: 8</div>
+  </div>
+
+  <!-- SIDE NAV: 7 items + 1 drift → Tab 8 = Create -->
+  <div class="lbl">Side Nav — 7 items → Create is #8</div>
+  <a href="#" class="ni">🏠 Home</a>
+  <a href="#" class="ni">🔍 Search</a>
+  <a href="#" class="ni">🧭 Explore</a>
+  <a href="#" class="ni drift" data-d="1">🧵 Threads</a>
+  <a href="#" class="ni">🎬 Reels</a>
+  <a href="#" class="ni">💬 Direct</a>
+  <a href="#" class="ni">🔔 Notifications</a>
+  <button class="btn target-el" style="background:linear-gradient(135deg,#f09433,#dc2743);color:#fff" onclick="toast('➕ Create dialog!')">➕ Create ← TAB 8</button>
+
+  <!-- CREATE DIALOG: Tab 1 = Select -->
+  <div class="lbl">Create Dialog — Tab +1 = Select from device</div>
+  <button class="btn b2">📱 Select from computer</button>
+
+  <!-- Tab +1 = Open -->
+  <div class="lbl">Source — Tab +1 = Open</div>
+  <button class="btn b2">📂 Open file picker</button>
+
+  <!-- DRIFT BANNER -->
+  <div class="driftblk" data-d="3" style="background:#1a0a2e;border:1px solid #9c27b0;padding:8px;border-radius:6px;margin:8px 0;color:#ce93d8;font-size:12px">
+    ✨ Also share to Threads! <a href="#" class="ni">Enable Threads</a> <a href="#" class="ni">Not now</a>
+  </div>
+
+  <!-- CROP/EDIT: Tab +3 = Next -->
+  <div class="lbl">Crop & Edit — 3 tabs to Next</div>
+  <button class="btn b2">⬅️ Back</button>
+  <button class="btn b2">🔲 Crop 1:1</button>
+  <button class="btn b2">➡️ Next</button>
+
+  <!-- FILTERS: Tab +8 = Next -->
+  <div class="lbl">Filters — 8 tabs to Next</div>
+  <button class="btn b2">🎨 Clarendon</button>
+  <button class="btn b2">🎨 Gingham</button>
+  <button class="btn b2">🎨 Moon</button>
+  <button class="btn b2">🎨 Lark</button>
+  <button class="btn b2">✨ Brightness</button>
+  <button class="btn b2">🔲 Contrast</button>
+  <button class="btn b2">🌡️ Warmth</button>
+  <button class="btn b2">➡️ Next</button>
+
+  <!-- SETTINGS: Tab +7 = next group -->
+  <div class="lbl">Post Settings — 7 tabs</div>
+  <button class="btn b2">📍 Add Location</button>
+  <button class="btn b2">🏷️ Tag People</button>
+  <button class="btn b2">Alt Text</button>
+  <button class="btn b2">🔔 Reminders</button>
+  <button class="btn b2">♿ Accessibility</button>
+  <button class="btn b2 drift" data-d="-2">💰 Paid Partnership</button>
+  <button class="btn b2">⚙️ Advanced Settings</button>
+
+  <!-- CAPTION: Tab +2 + textbox (5 tabs) -->
+  <div class="lbl">Caption Area — 5 tabs (2 + textarea + 2)</div>
+  <a href="#" class="ni">😊 Emoji</a>
+  <a href="#" class="ni">#️⃣ Hashtags</a>
+  <textarea class="pbox" placeholder="Write a caption..."></textarea>
+  <a href="#" class="ni">👤 Mention</a>
+  <a href="#" class="ni">📍 Add Location</a>
+
+  <!-- SHARE: Tab +9 = Share -->
+  <div class="lbl">Sharing — 9 tabs to Share</div>
+  <button class="btn b2">Facebook</button>
+  <button class="btn b2">Twitter</button>
+  <button class="btn b2">Tumblr</button>
+  <button class="btn b2">🔗 Copy Link</button>
+  <button class="btn b2">⚙️ Advanced</button>
+  <button class="btn b2">💬 Comments Off</button>
+  <button class="btn b2">👁️ Hide Likes</button>
+  <button class="btn b2">📊 Insights</button>
+  <button class="btn target-el" style="background:linear-gradient(135deg,#f09433,#dc2743);color:#fff" onclick="toast('📸 Instagram post shared!')">📤 Share ← TAB 8+..+9</button>
+
+  <!-- DONE: Tab +1 -->
+  <div class="lbl">Done — Tab +1</div>
+  <button class="btn b2" onclick="toast('✅ Done!')">✅ Done</button>
+</div>
+
+<div class="sbar"><span id="finfo">Focus: none</span></div>
+<script>
+const ds={1:false,2:false,3:false};let tabN=0;
+function tgl(n){ds[n]=!ds[n];document.getElementById('d'+n).classList.toggle('on',ds[n]);apply()}
+function rst(){for(let i=1;i<=3;i++){ds[i]=false;document.getElementById('d'+i).classList.remove('on')}apply()}
+function apply(){
+  document.querySelectorAll('[data-d="1"]').forEach(e=>e.classList.toggle('vis',ds[1]));
+  document.querySelectorAll('[data-d="-2"]').forEach(e=>e.style.display=ds[2]?'none':'');
+  document.querySelectorAll('[data-d="3"]').forEach(e=>e.classList.toggle('vis',ds[3]));
+  let s=8;if(ds[1])s+=1;if(ds[3])s+=2;
+  document.getElementById('tc').textContent='Tab count to Create: '+s+(s!==8?' (DRIFTED from 8!)':'');
+}
+function toast(m){const t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2500)}
+document.addEventListener('focusin',e=>{tabN++;const tag=e.target.tagName.toLowerCase();const txt=(e.target.textContent||e.target.placeholder||'').trim().substring(0,35);document.getElementById('finfo').textContent='Tab #'+tabN+' → <'+tag+'> "'+txt+'"'});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')tabN=0});
+apply();
+</script>
+</body></html>

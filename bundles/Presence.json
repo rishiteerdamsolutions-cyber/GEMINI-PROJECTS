@@ -1,0 +1,79 @@
+{
+  "slug": "Presence",
+  "display_name": "Presence",
+  "children": [
+    "Facebook_Post",
+    "Instagram_Post",
+    "Linkedin_Post",
+    "Status_Whatsapp_Imageplustext",
+    "Status_Whatsapp_Text",
+    "X_post"
+  ],
+  "notify_mode": "one",
+  "notify_same_for_all_flows": true,
+  "notify_number": "919505009699",
+  "notify_numbers_by_flow": {},
+  "schedule": {
+    "enabled": true,
+    "mode": "daily",
+    "interval_minutes": 5,
+    "interval_hours": 24,
+    "daily_time": "20:35",
+    "weekly_times": {
+      "mon": "",
+      "tue": "",
+      "wed": "",
+      "thu": "",
+      "fri": "",
+      "sat": "",
+      "sun": ""
+    }
+  },
+  "scheduler_run_count": 1,
+  "last_run_at": "2026-04-24T15:22:40.533580Z",
+  "next_run_at": "2026-04-29T20:35:00",
+  "last_run_results": [
+    {
+      "child": "Facebook_Post",
+      "status": "ok",
+      "started_at": "2026-04-24T15:05:03.153387Z",
+      "finished_at": "2026-04-24T15:08:14.479068Z",
+      "error": ""
+    },
+    {
+      "child": "Instagram_Post",
+      "status": "ok",
+      "started_at": "2026-04-24T15:08:14.479086Z",
+      "finished_at": "2026-04-24T15:11:17.034027Z",
+      "error": ""
+    },
+    {
+      "child": "Linkedin_Post",
+      "status": "ok",
+      "started_at": "2026-04-24T15:11:17.034058Z",
+      "finished_at": "2026-04-24T15:13:44.194597Z",
+      "error": ""
+    },
+    {
+      "child": "Status_Whatsapp_Imageplustext",
+      "status": "ok",
+      "started_at": "2026-04-24T15:13:44.194635Z",
+      "finished_at": "2026-04-24T15:17:00.418727Z",
+      "error": ""
+    },
+    {
+      "child": "Status_Whatsapp_Text",
+      "status": "ok",
+      "started_at": "2026-04-24T15:17:00.418758Z",
+      "finished_at": "2026-04-24T15:19:57.302014Z",
+      "error": ""
+    },
+    {
+      "child": "X_post",
+      "status": "ok",
+      "started_at": "2026-04-24T15:19:57.302035Z",
+      "finished_at": "2026-04-24T15:22:40.532892Z",
+      "error": ""
+    }
+  ]
+}
