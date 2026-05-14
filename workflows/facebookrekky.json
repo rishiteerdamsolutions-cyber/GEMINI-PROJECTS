@@ -1,0 +1,385 @@
+{
+  "workflow_name": "facebookrekky",
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "click",
+      "description": "BODY \"\"",
+      "focus_target": "BODY"
+    },
+    {
+      "step": 2,
+      "action_type": "click",
+      "description": "BODY \"{\"require\":[[\"qplTimingsServerJS\",null,null,[\"7633516474494176996\",\"splash_screen_show\"]]]}\r\n\r\n\r\n\r\n{\"require\":[[\"HasteSuppor\"",
+      "focus_target": "BODY \"{\"require\":[[\"qplTimingsServerJS\",null,null,[\"7633516474494176996\",\"splash_screen_show\"]]]}\r\n\r\n\r\n\r\n{\"require\":[[\"HasteSuppor\""
+    },
+    {
+      "step": 3,
+      "action_type": "click",
+      "description": "A \"Facebook\"",
+      "focus_target": "A \"Facebook\""
+    },
+    {
+      "step": 4,
+      "action_type": "click",
+      "description": "INPUT \"Search Facebook\"",
+      "focus_target": "INPUT \"Search Facebook\""
+    },
+    {
+      "step": 5,
+      "action_type": "click",
+      "description": "A \"Home\"",
+      "focus_target": "A \"Home\""
+    },
+    {
+      "step": 6,
+      "action_type": "click",
+      "description": "A \"Pages\"",
+      "focus_target": "A \"Pages\""
+    },
+    {
+      "step": 7,
+      "action_type": "click",
+      "description": "A \"Professional dashboard\"",
+      "focus_target": "A \"Professional dashboard\""
+    },
+    {
+      "step": 8,
+      "action_type": "click",
+      "description": "A \"Ad Centre\"",
+      "focus_target": "A \"Ad Centre\""
+    },
+    {
+      "step": 9,
+      "action_type": "click",
+      "description": "A \"Reels\"",
+      "focus_target": "A \"Reels\""
+    },
+    {
+      "step": 10,
+      "action_type": "click",
+      "description": "DIV \"Facebook menu\"",
+      "focus_target": "DIV \"Facebook menu\""
+    },
+    {
+      "step": 11,
+      "action_type": "click",
+      "description": "A \"Messenger\"",
+      "focus_target": "A \"Messenger\""
+    },
+    {
+      "step": 12,
+      "action_type": "click",
+      "description": "DIV \"Notifications, 4 unread\"",
+      "focus_target": "DIV \"Notifications, 4 unread\""
+    },
+    {
+      "step": 13,
+      "action_type": "click",
+      "description": "DIV \"Your profile\"",
+      "focus_target": "DIV \"Your profile\""
+    },
+    {
+      "step": 14,
+      "action_type": "click",
+      "description": "A \"AI Developer India\"",
+      "focus_target": "A \"AI Developer India\""
+    },
+    {
+      "step": 15,
+      "action_type": "click",
+      "description": "A \"Professional dashboard\"",
+      "focus_target": "A \"Professional dashboard\""
+    },
+    {
+      "step": 16,
+      "action_type": "click",
+      "description": "A \"Ads Manager\"",
+      "focus_target": "A \"Ads Manager\""
+    },
+    {
+      "step": 17,
+      "action_type": "click",
+      "description": "A \"Ad Centre\"",
+      "focus_target": "A \"Ad Centre\""
+    },
+    {
+      "step": 18,
+      "action_type": "click",
+      "description": "A \"Meta Business Suite\"",
+      "focus_target": "A \"Meta Business Suite\""
+    },
+    {
+      "step": 19,
+      "action_type": "click",
+      "description": "DIV \"See more\"",
+      "focus_target": "DIV \"See more\""
+    },
+    {
+      "step": 20,
+      "action_type": "click",
+      "description": "A \"Meta AI\"",
+      "focus_target": "A \"Meta AI\""
+    },
+    {
+      "step": 21,
+      "action_type": "click",
+      "description": "A \"Feeds\"",
+      "focus_target": "A \"Feeds\""
+    },
+    {
+      "step": 22,
+      "action_type": "click",
+      "description": "A \"Groups\"",
+      "focus_target": "A \"Groups\""
+    },
+    {
+      "step": 23,
+      "action_type": "click",
+      "description": "DIV \"See more\"",
+      "focus_target": "DIV \"See more\""
+    },
+    {
+      "step": 24,
+      "action_type": "click",
+      "description": "A \"Privacy\"",
+      "focus_target": "A \"Privacy\""
+    },
+    {
+      "step": 25,
+      "action_type": "click",
+      "description": "A \"Terms\"",
+      "focus_target": "A \"Terms\""
+    },
+    {
+      "step": 26,
+      "action_type": "click",
+      "description": "A \"Advertising\"",
+      "focus_target": "A \"Advertising\""
+    },
+    {
+      "step": 27,
+      "action_type": "click",
+      "description": "A \"Ad choices\"",
+      "focus_target": "A \"Ad choices\""
+    },
+    {
+      "step": 28,
+      "action_type": "click",
+      "description": "A \"Cookies\"",
+      "focus_target": "A \"Cookies\""
+    },
+    {
+      "step": 29,
+      "action_type": "click",
+      "description": "DIV \"More\"",
+      "focus_target": "DIV \"More\""
+    },
+    {
+      "step": 30,
+      "action_type": "click",
+      "description": "A \"\"",
+      "focus_target": "A"
+    },
+    {
+      "step": 31,
+      "action_type": "click",
+      "description": "A \"AI Developer India's timeline\"",
+      "focus_target": "A \"AI Developer India's timeline\""
+    },
+    {
+      "step": 32,
+      "action_type": "click",
+      "description": "DIV \"What's on your mind, AI Developer India?\"",
+      "focus_target": "DIV \"What's on your mind, AI Developer India?\""
+    },
+    {
+      "step": 33,
+      "action_type": "click",
+      "description": "H2 \"Create post\"",
+      "focus_target": "H2 \"Create post\""
+    },
+    {
+      "step": 34,
+      "action_type": "click",
+      "description": "DIV \"\"",
+      "focus_target": "DIV"
+    },
+    {
+      "step": 35,
+      "action_type": "click",
+      "description": "DIV \"t\"",
+      "focus_target": "DIV \"t\""
+    },
+    {
+      "step": 36,
+      "action_type": "click",
+      "description": "DIV \"test\"",
+      "focus_target": "DIV \"test\""
+    },
+    {
+      "step": 37,
+      "action_type": "click",
+      "description": "DIV \"testi\"",
+      "focus_target": "DIV \"testi\""
+    },
+    {
+      "step": 38,
+      "action_type": "click",
+      "description": "DIV \"testing\"",
+      "focus_target": "DIV \"testing\""
+    },
+    {
+      "step": 39,
+      "action_type": "click",
+      "description": "DIV \"testing ai\"",
+      "focus_target": "DIV \"testing ai\""
+    },
+    {
+      "step": 40,
+      "action_type": "click",
+      "description": "DIV \"testing ai age\"",
+      "focus_target": "DIV \"testing ai age\""
+    },
+    {
+      "step": 41,
+      "action_type": "click",
+      "description": "DIV \"testing ai agent\"",
+      "focus_target": "DIV \"testing ai agent\""
+    },
+    {
+      "step": 42,
+      "action_type": "click",
+      "description": "DIV \"Show Background Options\"",
+      "focus_target": "DIV \"Show Background Options\""
+    },
+    {
+      "step": 43,
+      "action_type": "click",
+      "description": "DIV \"Emoji\"",
+      "focus_target": "DIV \"Emoji\""
+    },
+    {
+      "step": 44,
+      "action_type": "click",
+      "description": "DIV \"Add to your post\"",
+      "focus_target": "DIV \"Add to your post\""
+    },
+    {
+      "step": 45,
+      "action_type": "click",
+      "description": "DIV \"Photo/video\"",
+      "focus_target": "DIV \"Photo/video\""
+    },
+    {
+      "step": 46,
+      "action_type": "click",
+      "description": "DIV \"Tag people\"",
+      "focus_target": "DIV \"Tag people\""
+    },
+    {
+      "step": 47,
+      "action_type": "click",
+      "description": "DIV \"Live video\"",
+      "focus_target": "DIV \"Live video\""
+    },
+    {
+      "step": 48,
+      "action_type": "click",
+      "description": "DIV \"Check in\"",
+      "focus_target": "DIV \"Check in\""
+    },
+    {
+      "step": 49,
+      "action_type": "click",
+      "description": "DIV \"Feeling/activity\"",
+      "focus_target": "DIV \"Feeling/activity\""
+    },
+    {
+      "step": 50,
+      "action_type": "click",
+      "description": "DIV \"More post options\"",
+      "focus_target": "DIV \"More post options\""
+    },
+    {
+      "step": 51,
+      "action_type": "click",
+      "description": "DIV \"Next\"",
+      "focus_target": "DIV \"Next\""
+    },
+    {
+      "step": 52,
+      "action_type": "click",
+      "description": "DIV \"Back\"",
+      "focus_target": "DIV \"Back\""
+    },
+    {
+      "step": 53,
+      "action_type": "click",
+      "description": "DIV \"Post audiencePublic\"",
+      "focus_target": "DIV \"Post audiencePublic\""
+    },
+    {
+      "step": 54,
+      "action_type": "click",
+      "description": "DIV \"Scheduling optionsPublish now\"",
+      "focus_target": "DIV \"Scheduling optionsPublish now\""
+    },
+    {
+      "step": 55,
+      "action_type": "click",
+      "description": "DIV \"Share to groupsReach more people when you share your post in relevant groups.\"",
+      "focus_target": "DIV \"Share to groupsReach more people when you share your post in relevant groups.\""
+    },
+    {
+      "step": 56,
+      "action_type": "click",
+      "description": "DIV \"MonetisationEarn money on your content\"",
+      "focus_target": "DIV \"MonetisationEarn money on your content\""
+    },
+    {
+      "step": 57,
+      "action_type": "click",
+      "description": "DIV \"Share to storyPublic \u00b7 Sharing this and future Posts.\"",
+      "focus_target": "DIV \"Share to storyPublic \u00b7 Sharing this and future Posts.\""
+    },
+    {
+      "step": 58,
+      "action_type": "click",
+      "description": "DIV \"Boost postYou'll choose settings after you click Post.\"",
+      "focus_target": "DIV \"Boost postYou'll choose settings after you click Post.\""
+    },
+    {
+      "step": 59,
+      "action_type": "click",
+      "description": "INPUT \"on\"",
+      "focus_target": "INPUT \"on\""
+    },
+    {
+      "step": 60,
+      "action_type": "click",
+      "description": "DIV \"Close\"",
+      "focus_target": "DIV \"Close\""
+    },
+    {
+      "step": 61,
+      "action_type": "click",
+      "description": "INPUT \"on\"",
+      "focus_target": "INPUT \"on\""
+    },
+    {
+      "step": 62,
+      "action_type": "click",
+      "description": "DIV \"What's on your mind, AI Developer India?\"",
+      "focus_target": "DIV \"What's on your mind, AI Developer India?\""
+    },
+    {
+      "step": 63,
+      "action_type": "click",
+      "description": "BODY \"{\"require\":[[\"qplTimingsServerJS\",null,null,[\"7633516946658516723\",\"splash_screen_show\"]]]}\r\n\r\n\r\n\r\n{\"require\":[[\"HasteSuppor\"",
+      "focus_target": "BODY \"{\"require\":[[\"qplTimingsServerJS\",null,null,[\"7633516946658516723\",\"splash_screen_show\"]]]}\r\n\r\n\r\n\r\n{\"require\":[[\"HasteSuppor\""
+    }
+  ],
+  "created_at": "2026-04-27T19:02:28.293120",
+  "total_steps": 63
+}

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>cusear™ WRA</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--gold:#c9a96e;--bg:#0d0d0d;--bg2:#141414;--bg3:#1c1c1c;
+      --text:#e8e8e8;--muted:#777;--border:#252525;--ok:#86efac;--err:#f87171}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,sans-serif;min-height:100vh}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;border-bottom:1px solid var(--border);background:var(--bg2)}
+.logo{font-size:.95rem;font-weight:700;color:var(--gold)}
+#status{font-size:.78rem;color:var(--muted);display:flex;align-items:center;gap:6px}
+.dot{width:8px;height:8px;border-radius:50%;background:#3a3a3a}.dot.ok{background:var(--ok)}
+.tabs{display:flex;border-bottom:1px solid var(--border);background:var(--bg2);padding:0 24px}
+.tab{padding:13px 20px;cursor:pointer;font-size:.86rem;color:var(--muted);border-bottom:2px solid transparent;font-weight:500}
+.tab:hover{color:var(--text)}.tab.active{color:var(--gold);border-bottom-color:var(--gold)}
+main{padding:28px 24px;max-width:880px}
+.panel{display:none}.panel.active{display:block}
+.card{background:var(--bg3);border:1px solid var(--border);border-radius:10px;padding:20px;margin-bottom:16px}
+.card-title{font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-bottom:14px}
+label.lbl{display:block;font-size:.72rem;color:var(--muted);margin-bottom:5px;font-weight:600;text-transform:uppercase}
+input.fld,select.fld,textarea.fld{width:100%;background:var(--bg2);border:1px solid var(--border);color:var(--text);border-radius:7px;padding:9px 13px;font-size:.88rem;outline:none}
+input.fld:focus,select.fld:focus{border-color:var(--gold)}
+.btn{padding:10px 22px;border-radius:7px;font-weight:700;font-size:.86rem;cursor:pointer;border:none;display:inline-flex;align-items:center;gap:6px}
+.btn:disabled{opacity:.35;cursor:not-allowed}
+.btn-gold{background:var(--gold);color:#000}.btn-outline{background:transparent;border:1px solid var(--border);color:var(--text)}
+.btn-sm{padding:5px 12px;font-size:.76rem}
+.step-row{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--bg2);border-radius:7px;border:1px solid var(--border);margin-bottom:6px}
+.step-num{width:26px;height:26px;border-radius:50%;background:var(--gold);color:#000;font-weight:700;font-size:.78rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.step-info{flex:1}.step-action{font-size:.72rem;color:var(--gold);font-weight:700;text-transform:uppercase}
+.step-desc{font-size:.83rem;margin-top:2px}
+.log-box{background:#0a0a0a;border:1px solid var(--border);border-radius:7px;padding:14px;font-family:'Courier New',monospace;font-size:.76rem;height:240px;overflow-y:auto;line-height:1.7;white-space:pre-wrap}
+.badge{padding:3px 10px;border-radius:12px;font-size:.72rem;font-weight:700;display:inline-block}
+.badge-ok{background:#0a2a12;border:1px solid #15532e;color:var(--ok)}
+.badge-err{background:#2a0a0a;border:1px solid #7f1d1d;color:var(--err)}
+.badge-gold{background:#1a1400;border:1px solid #3a2a00;color:var(--gold)}
+.wra-3col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:14px}
+.wra-col{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:14px;min-height:120px}
+.wra-col-title{font-size:.76rem;font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:6px}
+@media(max-width:700px){.wra-3col{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">⚡ cusear™ WRA</div>
+  <div id="status"><div class="dot" id="dot"></div><span id="status-text">Connecting…</span></div>
+</header>
+
+<div class="tabs">
+  <div class="tab active" onclick="switchTab('wra',this)">🔄 WRA Pipeline</div>
+  <div class="tab" onclick="switchTab('rekky',this)">🔴 Rekky</div>
+  <div class="tab" onclick="switchTab('builder',this)">📝 Builder</div>
+  <div class="tab" onclick="switchTab('saved',this)">📁 Saved</div>
+</div>
+
+<main>
+
+<!-- ═══════════════ WRA PIPELINE ═══════════════ -->
+<div class="panel active" id="panel-wra">
+  <div class="card">
+    <div class="card-title">WRA — Workflow · Rekky · Agami</div>
+    <p style="font-size:.82rem;color:var(--muted);margin-bottom:14px;line-height:1.5">
+      Select a workflow. Three agents work together: <strong>Rekky</strong> checks elements,
+      <strong>Agami</strong> heals drift, <strong>Workflow</strong> executes.
+    </p>
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px">
+      <select id="wra-wf-select" class="fld" style="max-width:300px"></select>
+      <button class="btn btn-gold" onclick="wraRunPipeline()">🔄 Run Full Pipeline</button>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">
+      <button class="btn btn-outline btn-sm" onclick="wraRunRekky()">🔍 Rekky Only</button>
+      <button class="btn btn-outline btn-sm" onclick="wraRunAgami()">🐛 Agami Only</button>
+      <button class="btn btn-outline btn-sm" onclick="wraRunExecute()">▶ Execute Only</button>
+      <span class="badge badge-gold" id="wra-phase">Idle</span>
+      <span class="badge badge-gold" id="wra-step">0/0</span>
+    </div>
+  </div>
+
+  <!-- Three columns -->
+  <div class="wra-3col">
+    <div class="wra-col">
+      <div class="wra-col-title">📋 Workflow <span class="badge badge-gold" id="wra-wf-count">0 steps</span></div>
+      <div id="wra-wf-steps" style="max-height:300px;overflow-y:auto;font-size:.78rem"></div>
+    </div>
+    <div class="wra-col" style="border-color:var(--ok)">
+      <div class="wra-col-title" style="color:var(--ok)">🔍 Rekky Check <span class="badge badge-ok" id="wra-rekky-status">—</span></div>
+      <div id="wra-rekky-results" style="max-height:300px;overflow-y:auto;font-size:.78rem"></div>
+    </div>
+    <div class="wra-col" style="border-color:var(--gold)">
+      <div class="wra-col-title" style="color:var(--gold)">🐛 Agami Heal <span class="badge badge-gold" id="wra-agami-status">—</span></div>
+      <div id="wra-agami-results" style="max-height:300px;overflow-y:auto;font-size:.78rem"></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:14px">
+    <div class="card-title">Live Log</div>
+    <div class="log-box" id="wra-log"></div>
+  </div>
+</div>
+
+<!-- ═══════════════ REKKY RECORDER ═══════════════ -->
+<div class="panel" id="panel-rekky">
+  <div class="card">
+    <div class="card-title">🔴 Rekky Recorder</div>
+    <p style="font-size:.82rem;color:var(--muted);margin-bottom:14px;line-height:1.5">
+      Record a new workflow. Interact with Chrome — Rekky captures every element you focus on.
+    </p>
+    <div style="margin-bottom:14px">
+      <label class="lbl">Workflow Name</label>
+      <input class="fld" id="rekky-name" placeholder="e.g. Facebook_Post" style="max-width:300px">
+    </div>
+    <div style="display:flex;gap:10px;align-items:center;margin-bottom:14px">
+      <button class="btn btn-gold" id="rekky-toggle" onclick="toggleRekky()">🔴 Start Recording</button>
+      <span id="rekky-status" style="font-size:.82rem;color:var(--muted)">Stopped</span>
+    </div>
+    <div id="rekky-live" style="max-height:300px;overflow-y:auto"></div>
+  </div>
+</div>
+
+<!-- ═══════════════ BUILDER ═══════════════ -->
+<div class="panel" id="panel-builder">
+  <div class="card">
+    <div class="card-title">📝 Step Builder</div>
+    <div style="margin-bottom:10px">
+      <label class="lbl">Workflow Name</label>
+      <input class="fld" id="build-wf" placeholder="e.g. Facebook_Post" style="max-width:300px">
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin-bottom:10px">
+      <div style="min-width:140px"><label class="lbl">Action</label>
+        <select class="fld" id="build-action" onchange="onBuildActionChange()">
+          <option value="open_url">🌐 Open URL</option>
+          <option value="click">🖱 Click</option>
+          <option value="press_tab">⇥ Tab</option>
+          <option value="press_enter">⏎ Enter</option>
+          <option value="type">⌨ Type</option>
+          <option value="ai_type">🧠 AI Type</option>
+          <option value="wait">⏳ Wait</option>
+          <option value="press_space">␣ Space</option>
+          <option value="paste">📥 Paste</option>
+        </select>
+      </div>
+      <div style="flex:1;min-width:200px"><label class="lbl">Description</label>
+        <input class="fld" id="build-desc" placeholder="e.g. Click Post button"></div>
+    </div>
+    <div id="build-url-row"><label class="lbl">URL</label><input class="fld" id="build-url" placeholder="https://facebook.com" style="margin-bottom:8px"></div>
+    <div id="build-text-row" style="display:none"><label class="lbl">Text</label><textarea class="fld" id="build-text" rows="2" style="margin-bottom:8px"></textarea></div>
+    <div id="build-ai-row" style="display:none"><label class="lbl">AI Prompt</label><textarea class="fld" id="build-ai" rows="2" style="margin-bottom:8px"></textarea></div>
+    <div id="build-tab-row" style="display:none"><label class="lbl">Tab count</label><input class="fld" id="build-tabcount" type="number" value="1" min="1" style="max-width:80px;margin-bottom:8px"></div>
+    <div id="build-wait-row" style="display:none"><label class="lbl">Wait seconds</label><input class="fld" id="build-waitsec" type="number" value="2" min="0.5" step="0.5" style="max-width:80px;margin-bottom:8px"></div>
+    <div id="build-focus-row" style="display:none"><label class="lbl">Focus Target (element identity)</label><input class="fld" id="build-focus" placeholder='e.g. BUTTON "Post"' style="margin-bottom:8px"></div>
+    <div style="display:flex;gap:8px;align-items:center">
+      <button class="btn btn-gold" onclick="addStep()">+ Add Step</button>
+      <span id="build-status" style="font-size:.78rem;color:var(--ok)"></span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ SAVED ═══════════════ -->
+<div class="panel" id="panel-saved">
+  <div class="card">
+    <div class="card-title">📁 Saved Workflows</div>
+    <div id="saved-list"></div>
+  </div>
+  <div class="card" id="saved-detail" style="display:none">
+    <div class="card-title" id="saved-detail-name"></div>
+    <div id="saved-detail-steps"></div>
+  </div>
+</div>
+
+</main>
+
+<script>
+const API = `http://127.0.0.1:${location.port || 7799}`;
+let rekkyOn = false, rekkyPoll = null;
+
+function switchTab(name, el) {
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('panel-'+name).classList.add('active');
+  if (name === 'wra' || name === 'saved') loadWorkflows();
+}
+
+// Health check
+setInterval(async () => {
+  try {
+    const r = await fetch(`${API}/health`);
+    document.getElementById('dot').classList.toggle('ok', r.ok);
+    document.getElementById('status-text').textContent = r.ok ? 'Online' : 'Offline';
+  } catch { document.getElementById('dot').classList.remove('ok'); document.getElementById('status-text').textContent = 'Offline'; }
+}, 3000);
+
+async function loadWorkflows() {
+  try {
+    const r = await fetch(`${API}/workflows`); const d = await r.json();
+    const wfs = d.workflows || [];
+    // WRA selector
+    const sel = document.getElementById('wra-wf-select');
+    const cur = sel?.value;
+    if (sel) { sel.innerHTML = '<option value="">-- Select workflow --</option>';
+      wfs.forEach(w => sel.innerHTML += `<option value="${w.name}" ${w.name===cur?'selected':''}>${w.name} (${w.total_steps} steps)</option>`); }
+    // Saved list
+    const list = document.getElementById('saved-list');
+    if (list) { list.innerHTML = wfs.length ? '' : '<p style="color:var(--muted)">No workflows yet</p>';
+      wfs.forEach(w => { list.innerHTML += `<div class="step-row" style="cursor:pointer" onclick="loadWorkflowDetail('${w.name}')">
+        <div class="step-num">${w.total_steps}</div><div class="step-info"><div style="font-weight:600">${w.name}</div>
+        <div style="font-size:.72rem;color:var(--muted)">${w.total_steps} steps</div></div>
+        <button class="btn btn-sm" style="color:var(--err);border:1px solid #7f1d1d;background:none" onclick="event.stopPropagation();deleteWf('${w.name}')">🗑</button></div>`; }); }
+  } catch(e) { console.error(e); }
+}
+
+async function loadWorkflowDetail(name) {
+  const r = await fetch(`${API}/workflow/${encodeURIComponent(name)}`); const wf = await r.json();
+  document.getElementById('saved-detail').style.display = 'block';
+  document.getElementById('saved-detail-name').textContent = name;
+  const el = document.getElementById('saved-detail-steps');
+  el.innerHTML = (wf.steps||[]).map(s => `<div class="step-row"><div class="step-num">${s.step}</div><div class="step-info"><div class="step-action">${s.action_type}</div><div class="step-desc">${s.description||''}</div>${s.focus_target?`<div style="font-size:.7rem;color:var(--muted)">Target: ${s.focus_target}</div>`:''}</div></div>`).join('');
+}
+
+async function deleteWf(name) { if (!confirm(`Delete ${name}?`)) return; await fetch(`${API}/workflow/${name}`,{method:'DELETE'}); loadWorkflows(); }
+
+// Load WRA workflow steps into the 3-column view
+async function loadWRAWorkflow() {
+  const name = document.getElementById('wra-wf-select').value;
+  if (!name) return;
+  const r = await fetch(`${API}/workflow/${encodeURIComponent(name)}`); const wf = await r.json();
+  const steps = wf.steps || [];
+  document.getElementById('wra-wf-count').textContent = steps.length + ' steps';
+  document.getElementById('wra-wf-steps').innerHTML = steps.map(s =>
+    `<div style="padding:4px 0;border-bottom:1px solid var(--border)"><strong>${s.step}.</strong> ${s.action_type} — ${(s.description||'').substring(0,40)}</div>`
+  ).join('');
+}
+document.getElementById('wra-wf-select')?.addEventListener('change', loadWRAWorkflow);
+
+// WRA Pipeline
+async function wraRunPipeline() {
+  const name = document.getElementById('wra-wf-select').value;
+  if (!name) { alert('Select a workflow'); return; }
+  clearWRADisplay();
+  await fetch(`${API}/wra/run`, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({workflow_name:name})});
+  startWRAPolling();
+}
+async function wraRunRekky() {
+  const name = document.getElementById('wra-wf-select').value;
+  if (!name) { alert('Select a workflow'); return; }
+  clearWRADisplay();
+  await fetch(`${API}/wra/rekky-only`, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({workflow_name:name})});
+  startWRAPolling();
+}
+async function wraRunAgami() {
+  const name = document.getElementById('wra-wf-select').value;
+  if (!name) { alert('Select a workflow'); return; }
+  clearWRADisplay();
+  await fetch(`${API}/wra/agami-only`, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({workflow_name:name})});
+  startWRAPolling();
+}
+async function wraRunExecute() {
+  const name = document.getElementById('wra-wf-select').value;
+  if (!name) { alert('Select a workflow'); return; }
+  clearWRADisplay();
+  await fetch(`${API}/wra/execute-only`, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({workflow_name:name})});
+  startWRAPolling();
+}
+
+function clearWRADisplay() {
+  document.getElementById('wra-log').textContent = '';
+  document.getElementById('wra-rekky-results').innerHTML = '';
+  document.getElementById('wra-agami-results').innerHTML = '';
+  document.getElementById('wra-rekky-status').textContent = '—';
+  document.getElementById('wra-agami-status').textContent = '—';
+}
+
+let wraPollTimer = null;
+function startWRAPolling() {
+  if (wraPollTimer) clearInterval(wraPollTimer);
+  wraPollTimer = setInterval(async () => {
+    try {
+      const r = await fetch(`${API}/wra/status`); const s = await r.json();
+      document.getElementById('wra-phase').textContent = s.phase || 'idle';
+      document.getElementById('wra-step').textContent = `${s.step}/${s.total}`;
+      document.getElementById('wra-log').textContent = (s.log || []).join('\n');
+      document.getElementById('wra-log').scrollTop = 99999;
+      // Rekky results
+      const rr = (s.results || []).filter(x => x.status);
+      if (rr.length) {
+        const matches = rr.filter(x => x.status==='match').length;
+        const misses = rr.filter(x => x.status==='mismatch').length;
+        document.getElementById('wra-rekky-status').textContent = misses ? `❌ ${misses} mismatch` : `✅ ${matches} match`;
+        document.getElementById('wra-rekky-status').className = misses ? 'badge badge-err' : 'badge badge-ok';
+        document.getElementById('wra-rekky-results').innerHTML = rr.map(r => {
+          const color = r.status==='match'?'var(--ok)':r.status==='skip'?'var(--muted)':r.status==='healed'?'var(--gold)':'var(--err)';
+          const icon = r.status==='match'?'✅':r.status==='skip'?'⏭':r.status==='healed'?'🔧':'❌';
+          return `<div style="padding:3px 0;color:${color}">${icon} Step ${r.step}: ${r.action||''}</div>`;
+        }).join('');
+      }
+      // Agami results
+      const ar = (s.results || []).filter(x => x.status === 'healed' || x.status === 'not_found');
+      if (ar.length) {
+        document.getElementById('wra-agami-status').textContent = `🐛 ${ar.filter(x=>x.status==='healed').length} healed`;
+        document.getElementById('wra-agami-results').innerHTML = ar.map(a =>
+          `<div style="padding:3px 0;color:${a.status==='healed'?'var(--gold)':'var(--err)'}">${a.status==='healed'?'🔧':'❌'} Step ${a.step}: +${a.extra_tabs||'?'} tabs</div>`
+        ).join('');
+      }
+      if (['complete','failed','idle','rekky_pass','rekky_fail','agami_done'].includes(s.phase)) {
+        clearInterval(wraPollTimer); wraPollTimer = null;
+      }
+    } catch(e) {}
+  }, 800);
+}
+
+// Rekky Recorder
+async function toggleRekky() {
+  const name = document.getElementById('rekky-name').value.trim();
+  if (!name && !rekkyOn) { alert('Enter a workflow name'); return; }
+  if (!rekkyOn) {
+    await fetch(`${API}/rekky/start`, {method:'POST'});
+    rekkyOn = true;
+    document.getElementById('rekky-toggle').textContent = '⏹ Stop Recording';
+    document.getElementById('rekky-status').textContent = '● RECORDING';
+    document.getElementById('rekky-status').style.color = 'var(--err)';
+    rekkyPoll = setInterval(async () => {
+      const r = await fetch(`${API}/rekky/latest`, {method:'POST'}); const d = await r.json();
+      if (d.data) {
+        const el = d.data;
+        // Save as step
+        const form = new FormData();
+        form.append('workflow_name', name);
+        form.append('action_type', 'click');
+        form.append('description', `${el.tagName} "${el.text||''}"`);
+        form.append('focus_target', `${el.tagName} "${el.text||''}"`);
+        await fetch(`${API}/teach/step`, {method:'POST', body: form});
+        document.getElementById('rekky-live').innerHTML = `<div class="step-row" style="border-color:var(--ok)"><div class="step-num" style="background:var(--ok)">+</div><div class="step-info"><div class="step-action" style="color:var(--ok)">CAPTURED</div><div class="step-desc">&lt;${el.tagName}&gt; "${el.text||''}"</div></div></div>` + document.getElementById('rekky-live').innerHTML;
+      }
+    }, 500);
+  } else {
+    await fetch(`${API}/rekky/stop`, {method:'POST'});
+    rekkyOn = false; clearInterval(rekkyPoll);
+    document.getElementById('rekky-toggle').textContent = '🔴 Start Recording';
+    document.getElementById('rekky-status').textContent = 'Stopped';
+    document.getElementById('rekky-status').style.color = 'var(--muted)';
+  }
+}
+
+// Builder
+function onBuildActionChange() {
+  const a = document.getElementById('build-action').value;
+  document.getElementById('build-url-row').style.display = a==='open_url'?'':'none';
+  document.getElementById('build-text-row').style.display = a==='type'?'':'none';
+  document.getElementById('build-ai-row').style.display = a==='ai_type'?'':'none';
+  document.getElementById('build-tab-row').style.display = a==='press_tab'?'':'none';
+  document.getElementById('build-wait-row').style.display = a==='wait'?'':'none';
+  document.getElementById('build-focus-row').style.display = ['click','press_tab','press_enter'].includes(a)?'':'none';
+}
+
+async function addStep() {
+  const wf = document.getElementById('build-wf').value.trim();
+  if (!wf) { alert('Enter workflow name'); return; }
+  const form = new FormData();
+  form.append('workflow_name', wf);
+  form.append('action_type', document.getElementById('build-action').value);
+  form.append('description', document.getElementById('build-desc').value);
+  const url = document.getElementById('build-url').value; if (url) form.append('url', url);
+  const txt = document.getElementById('build-text').value; if (txt) form.append('type_text', txt);
+  const ai = document.getElementById('build-ai').value; if (ai) form.append('ai_prompt', ai);
+  const tc = document.getElementById('build-tabcount').value; if (tc) form.append('tab_count', tc);
+  const ws = document.getElementById('build-waitsec').value; if (ws) form.append('wait_seconds', ws);
+  const ft = document.getElementById('build-focus').value; if (ft) form.append('focus_target', ft);
+  const r = await fetch(`${API}/teach/step`, {method:'POST', body: form}); const d = await r.json();
+  document.getElementById('build-status').textContent = r.ok ? `✅ Step ${d.step} added` : `❌ ${d.error}`;
+  document.getElementById('build-desc').value = '';
+  setTimeout(() => document.getElementById('build-status').textContent = '', 3000);
+}
+
+// Init
+loadWorkflows();
+setTimeout(() => document.getElementById('dot').classList.add('ok'), 1000);
+</script>
+</body>
+</html>
