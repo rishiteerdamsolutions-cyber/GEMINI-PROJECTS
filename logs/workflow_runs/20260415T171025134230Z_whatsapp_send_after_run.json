@@ -1,0 +1,46 @@
+{
+  "audited_at": "2026-04-15T17:10:25.134705Z",
+  "workflow_name": "whatsapp_send_after_run",
+  "dry_run": true,
+  "total_steps": 7,
+  "ok_steps": 7,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_tab",
+      "status": "dry_run"
+    },
+    {
+      "step": 2,
+      "action": "wait",
+      "status": "dry_run"
+    },
+    {
+      "step": 3,
+      "action": "click",
+      "status": "dry_run"
+    },
+    {
+      "step": 4,
+      "action": "press_enter",
+      "status": "dry_run"
+    },
+    {
+      "step": 5,
+      "action": "wait",
+      "status": "dry_run"
+    },
+    {
+      "step": 6,
+      "action": "click",
+      "status": "dry_run"
+    },
+    {
+      "step": 7,
+      "action": "press_enter",
+      "status": "dry_run"
+    }
+  ]
+}

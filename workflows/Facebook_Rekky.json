@@ -1,0 +1,1556 @@
+{
+  "workflow_name": "Facebook_Rekky",
+  "total_steps": 40,
+  "taught_at": "2026-04-27T10:17:13.728881",
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "open_chrome",
+      "description": "Open Google Chrome",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 2,
+      "action_type": "wait",
+      "description": "Wait 7s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 7,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 3,
+      "action_type": "type",
+      "description": "https://www.facebook.com/",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "type_text": "https://www.facebook.com/",
+      "validation_sequence": [
+        {
+          "tagName": "body",
+          "id": "",
+          "className": "",
+          "text": "",
+          "role": ""
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 4,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "validation_sequence": [
+        {
+          "tagName": "body",
+          "id": "",
+          "className": "_6s5d _71pn system-fonts--body sf",
+          "text": "",
+          "role": ""
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 5,
+      "action_type": "maximize",
+      "description": "Maximize active window",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 6,
+      "action_type": "wait",
+      "description": "Wait 7s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 7,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 7,
+      "action_type": "press_tab",
+      "description": "Press Tab x31",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 31,
+      "validation_sequence": [
+        {
+          "tagName": "body",
+          "id": "",
+          "className": "_6s5d _71pn system-fonts--body sf",
+          "text": "Number of unread notifications\n4\nFacebook menu\nAI Developer India\nProfessional dashboard\nAds Manag",
+          "role": ""
+        },
+        {
+          "tagName": "body",
+          "id": "",
+          "className": "_6s5d _71pn system-fonts--body sf",
+          "text": "Home\nNumber of unread notifications\n4\nFacebook menu\nAI Developer India\nProfessional dashboard\nAds",
+          "role": ""
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv x1rg5ohu x1hc1fzr x1k90msu x6o7n8i xbxq160 x18bame2 x1a2a7pz xvetz19",
+          "text": "Facebook",
+          "role": "link"
+        },
+        {
+          "tagName": "input",
+          "id": "",
+          "className": "x1i10hfl xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1kdt53j x1yc453h xhb22t3 xb5gni xcj1dhv x2s2ed0 xq33zhf xjbqb8w xal68kn x51dqfy x1w4cqa3 x1byqp33 x972fbf x10w94by x1qhh985 x14e42zd x9f619 xzsf02u xdl72j9 x1iyjqo2 xs83m0k xjb2p0i x6prxxf xeuugli x1a2a7pz x1n2onr6 xdvlbce xf159sx xmzvs34 xm7lytj x1vqgdyp xtilpmw x1ad04t7 x1glnyev x1ix68h3 x19gujb8",
+          "text": "Search Facebook",
+          "role": "combobox"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1fmog5m xu25z0z x140muxe xo1y3bh x87ps6o x1lku1pv x6s0dn4 x78zum5 xdt5ytf x5yr21d xl56j7k x1n2onr6 xh8yej3 x18bame2 x1a2a7pz xvetz19",
+          "text": "Home",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz x1fmog5m xu25z0z x140muxe xo1y3bh x87ps6o x1lku1pv x6s0dn4 x78zum5 xdt5ytf x5yr21d xl56j7k x1n2onr6 xh8yej3",
+          "text": "Pages",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz x1fmog5m xu25z0z x140muxe xo1y3bh x87ps6o x1lku1pv x6s0dn4 x78zum5 xdt5ytf x5yr21d xl56j7k x1n2onr6 xh8yej3",
+          "text": "Professional dashboard",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz x1fmog5m xu25z0z x140muxe xo1y3bh x87ps6o x1lku1pv x6s0dn4 x78zum5 xdt5ytf x5yr21d xl56j7k x1n2onr6 xh8yej3",
+          "text": "Ad Centre",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz x1fmog5m xu25z0z x140muxe xo1y3bh x87ps6o x1lku1pv x6s0dn4 x78zum5 xdt5ytf x5yr21d xl56j7k x1n2onr6 xh8yej3",
+          "text": "Reels",
+          "role": "link"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1q0g3np x87ps6o x1lku1pv x6s0dn4 x1iwo8zk x1033uif x179ill4 x1b60jn0 x972fbf x10w94by x1qhh985 x14e42zd x9f619 x78zum5 xl56j7k xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x1vqgdyp x100vrsf x1qhmfi1",
+          "text": "Facebook menu",
+          "role": "button"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv x1rg5ohu",
+          "text": "Messenger",
+          "role": "link"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1q0g3np x87ps6o x1lku1pv x6s0dn4 x1iwo8zk x1033uif x179ill4 x1b60jn0 x972fbf x10w94by x1qhh985 x14e42zd x9f619 x78zum5 xl56j7k xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x1vqgdyp x100vrsf x1qhmfi1",
+          "text": "Notifications, 4 unread",
+          "role": "button"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv xzsf02u x1rg5ohu",
+          "text": "Your profile",
+          "role": "button"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv x1lliihq",
+          "text": "AI Developer India",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv x1lliihq",
+          "text": "Professional dashboard",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv x1lliihq",
+          "text": "Ads Manager",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv x1lliihq",
+          "text": "Ad Centre",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv x1lliihq",
+          "text": "Meta Business Suite",
+          "role": "link"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1q0g3np x87ps6o x1lku1pv x1obq294 x5a5i1n xde0f50 x15x8krk x1lliihq",
+          "text": "See more",
+          "role": "button"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv x1lliihq",
+          "text": "Meta AI",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv x1lliihq",
+          "text": "Feeds",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv x1lliihq",
+          "text": "Groups",
+          "role": "link"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1q0g3np x87ps6o x1lku1pv x1obq294 x5a5i1n xde0f50 x15x8krk x1lliihq",
+          "text": "See more",
+          "role": "button"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1gje4rg xkrqix3 x1sur9pj xi81zsa x1s688f",
+          "text": "Privacy",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1gje4rg xkrqix3 x1sur9pj xi81zsa x1s688f",
+          "text": "Terms",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1gje4rg xkrqix3 x1sur9pj xi81zsa x1s688f",
+          "text": "Advertising",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1gje4rg xkrqix3 x1sur9pj xi81zsa x1s688f",
+          "text": "Ad choices",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1gje4rg xkrqix3 x1sur9pj xi81zsa x1s688f",
+          "text": "Cookies",
+          "role": "link"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1fmog5m xu25z0z x140muxe xo1y3bh x1n2onr6 x87ps6o x1lku1pv x18bame2 x1a2a7pz xvetz19",
+          "text": "More",
+          "role": "button"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1ejq31n x18oe1m7 x1sy0etr xstzfhl x9f619 x1ypdohk x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz x87ps6o x1lku1pv x6s0dn4 x120xd9q x1k4ovr2 xdfaw6k xefzod x2c8kfy x78zum5 xt7dq6l xl56j7k xyamay9 x1l90r2v x1g0dm76 xpdmqnj x10l6tqk xtvsq51",
+          "text": "",
+          "role": "link"
+        },
+        {
+          "tagName": "a",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x87ps6o x1lku1pv x78zum5 x1xegmmw",
+          "text": "AI Developer India's timeline",
+          "role": "link"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 8,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "validation_sequence": [
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz x87ps6o x1lku1pv x6s0dn4 xmjcpbm x12ol6y4 x180vkcf x1khw62d x709u02 x78zum5 x1q0g3np x1iyjqo2 x1nhvcw1 x1n2onr6 xt7dq6l x1ba4aug x1y1aw1k xpdmqnj xwib8y2 x1g0dm76",
+          "text": "What's on your mind, AI Developer India?",
+          "role": "button"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 9,
+      "action_type": "ai_type",
+      "description": "AI: Write a high-engagement Facebook post in 150 words about Cusear\u2122 (Computer Use Automation Routine...",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "ai_prompt": "Write a high-engagement Facebook post in 150 words about Cusear\u2122 (Computer Use Automation Routine) and how it automates real computer tasks like posting on social media platforms.\nStructure Requirements:\nFirst Paragraph (The Hook): Start with a bold statement or a relatable problem about daily manual posting or repetitive digital work. Keep it under 40 words.\nHashtags: Immediately after the first paragraph, include 3\u20135 relevant hashtags (e.g., #Automation #AI #FutureOfWork #SocialMediaAutomation #Productivity).\nBody Paragraphs: Write 2 additional paragraphs. The second should explain a hidden benefit such as human-like behavior, avoiding repetitive patterns, and working within user-defined time windows. The third should be a Call to Conversation asking users about their current workflow or struggles with consistency.\nTone & Style:\nMaintain a professional yet conversational tone.\nEach paragraph should have a one-line gap.\nThe post must end with a question mark and ask a clear question.",
+      "validation_sequence": [
+        {
+          "tagName": "h2",
+          "id": "",
+          "className": "html-h2 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1vvkbs x1heor9g x1qlqyl8 x1pd3egz x1a2a7pz x193iq5w xeuugli",
+          "text": "Create post",
+          "role": ""
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 10,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "validation_sequence": [
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "xzsf02u x1a2a7pz x1n2onr6 x14wi4xw x9f619 x1lliihq x5yr21d xh8yej3 notranslate",
+          "text": "",
+          "role": "textbox"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 11,
+      "action_type": "press_tab",
+      "description": "Press Tab x9",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 9,
+      "validation_sequence": [
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "xzsf02u x1a2a7pz x1n2onr6 x14wi4xw x9f619 x1lliihq x5yr21d xh8yej3 notranslate",
+          "text": "t",
+          "role": "textbox"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "xzsf02u x1a2a7pz x1n2onr6 x14wi4xw x9f619 x1lliihq x5yr21d xh8yej3 notranslate",
+          "text": "test",
+          "role": "textbox"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "xzsf02u x1a2a7pz x1n2onr6 x14wi4xw x9f619 x1lliihq x5yr21d xh8yej3 notranslate",
+          "text": "testin",
+          "role": "textbox"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "xzsf02u x1a2a7pz x1n2onr6 x14wi4xw x9f619 x1lliihq x5yr21d xh8yej3 notranslate",
+          "text": "testing",
+          "role": "textbox"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv x18bame2 x1a2a7pz xvetz19",
+          "text": "Show Background Options",
+          "role": "button"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x1ypdohk xdl72j9 x2lah0s x3ct3a4 x2lwn1j xeuugli x1hl2dhg xggy1nq x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv xjyslct xjbqb8w x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1ja2u2z x18bame2 x1a2a7pz xvetz19",
+          "text": "Emoji",
+          "role": "button"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv x18bame2 x1a2a7pz xvetz19",
+          "text": "Add to your post",
+          "role": "button"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x1ypdohk xdl72j9 x2lah0s x3ct3a4 x2lwn1j xeuugli x1hl2dhg xggy1nq x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv xjyslct xjbqb8w x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1ja2u2z",
+          "text": "Photo/video",
+          "role": "button"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x1ypdohk xdl72j9 x2lah0s x3ct3a4 x2lwn1j xeuugli x1hl2dhg xggy1nq x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv xjyslct xjbqb8w x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1ja2u2z",
+          "text": "Tag people",
+          "role": "button"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 12,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "validation_sequence": [
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x1ypdohk xdl72j9 x2lah0s x3ct3a4 x2lwn1j xeuugli x1hl2dhg xggy1nq x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv xjyslct xjbqb8w x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1ja2u2z",
+          "text": "Live video",
+          "role": "button"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 13,
+      "action_type": "wait",
+      "description": "Wait 10s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 10,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 14,
+      "action_type": "press_tab",
+      "description": "Press Tab x6",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 6,
+      "validation_sequence": [
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x1ypdohk xdl72j9 x2lah0s x3ct3a4 x2lwn1j xeuugli x1hl2dhg xggy1nq x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv xjyslct xjbqb8w x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1ja2u2z",
+          "text": "Check in",
+          "role": "button"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x1ypdohk xdl72j9 x2lah0s x3ct3a4 x2lwn1j xeuugli x1hl2dhg xggy1nq x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv xjyslct xjbqb8w x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1ja2u2z",
+          "text": "Feeling/activity",
+          "role": "button"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x1ypdohk xdl72j9 x2lah0s x3ct3a4 x2lwn1j xeuugli x1hl2dhg xggy1nq x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv xjyslct xjbqb8w x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1ja2u2z",
+          "text": "More post options",
+          "role": "button"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x1ypdohk x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz x1fmog5m xu25z0z x140muxe xo1y3bh x87ps6o x1lku1pv x9f619 x3nfvp2 xdt5ytf xl56j7k x1n2onr6 xh8yej3",
+          "text": "Next",
+          "role": "button"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1q0g3np x87ps6o x1lku1pv x6s0dn4 x1iwo8zk x1033uif x179ill4 x1b60jn0 x972fbf x10w94by x1qhh985 x14e42zd x9f619 x78zum5 xl56j7k xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 xc9qbxq x14qfxbe x1qhmfi1",
+          "text": "Back",
+          "role": "button"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x3nfvp2 x1q0g3np x87ps6o x1lku1pv x13t61ll x1kchd1x x1u0fnx4 xbxn0j6 xh8yej3",
+          "text": "Post audience\nPublic",
+          "role": "button"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 15,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "validation_sequence": [
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x3nfvp2 x1q0g3np x87ps6o x1lku1pv x13t61ll x1kchd1x x1u0fnx4 xbxn0j6 xh8yej3",
+          "text": "Scheduling options\nPublish now",
+          "role": "button"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 16,
+      "action_type": "press_tab",
+      "description": "Press Tab x2",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 2,
+      "validation_sequence": [
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x3nfvp2 x1q0g3np x87ps6o x1lku1pv x13t61ll x1kchd1x x1u0fnx4 xbxn0j6 xh8yej3",
+          "text": "Share to groups\nReach more people when you share your post in relevant groups.",
+          "role": "button"
+        },
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x3nfvp2 x1q0g3np x87ps6o x1lku1pv x13t61ll x1kchd1x x1u0fnx4 xbxn0j6 xh8yej3",
+          "text": "Monetisation\nEarn money on your content",
+          "role": "button"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 17,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "validation_sequence": [
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x3nfvp2 x1q0g3np x87ps6o x1lku1pv x13t61ll x1kchd1x x1u0fnx4 xbxn0j6 xh8yej3",
+          "text": "Share to story\nPublic \u00b7 Sharing this and future Posts.",
+          "role": "button"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 18,
+      "action_type": "wait",
+      "description": "Wait 3s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 3,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 19,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "validation_sequence": [
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x3nfvp2 x1q0g3np x87ps6o x1lku1pv x13t61ll x1kchd1x x1u0fnx4 xbxn0j6 xh8yej3",
+          "text": "Boost post\nYou'll choose settings after you click Post.",
+          "role": "button"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 20,
+      "action_type": "wait",
+      "description": "Wait 10s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 10,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 21,
+      "action_type": "close_chrome",
+      "description": "Close Google Chrome (quit browser)",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 22,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "validation_sequence": [
+        {
+          "tagName": "input",
+          "id": "",
+          "className": "x1i10hfl x9f619 xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1ypdohk x5yr21d x1o0tod xdj266r x14z9mp xat24cr x1lziwak x1w3u9th x1a2a7pz xexx8yu xyri2b x18d9i69 x1c1uobl x10l6tqk x13vifvy xh8yej3",
+          "text": "on",
+          "role": "switch"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 23,
+      "action_type": "open_chrome",
+      "description": "Open Google Chrome",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 24,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 25,
+      "action_type": "type",
+      "description": "https://web.whatsapp.com/",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "type_text": "https://web.whatsapp.com/",
+      "validation_sequence": [
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1q0g3np x87ps6o x1lku1pv x6s0dn4 x1iwo8zk x1033uif x179ill4 x1b60jn0 x972fbf x10w94by x1qhh985 x14e42zd x9f619 x78zum5 xl56j7k xexx8yu xyri2b x18d9i69 x1c1uobl x1n2onr6 xc9qbxq x14qfxbe x1qhmfi1",
+          "text": "Close",
+          "role": "button"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 26,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "validation_sequence": [
+        {
+          "tagName": "input",
+          "id": "",
+          "className": "x1i10hfl x9f619 xggy1nq xtpw4lu x1tutvks x1s3xk63 x1s07b3s x1ypdohk x5yr21d x1o0tod xdj266r x14z9mp xat24cr x1lziwak x1w3u9th x1a2a7pz xexx8yu xyri2b x18d9i69 x1c1uobl x10l6tqk x13vifvy xh8yej3",
+          "text": "on",
+          "role": "switch"
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 27,
+      "action_type": "maximize",
+      "description": "Maximize active window",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 28,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 29,
+      "action_type": "press_tab",
+      "description": "Press Tab x4",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 4,
+      "direct_jump": false,
+      "validation_sequence": [
+        {
+          "tagName": "div",
+          "id": "",
+          "className": "x1i10hfl x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz x87ps6o x1lku1pv x6s0dn4 xmjcpbm x12ol6y4 x180vkcf x1khw62d x709u02 x78zum5 x1q0g3np x1iyjqo2 x1nhvcw1 x1n2onr6 xt7dq6l x1ba4aug x1y1aw1k xpdmqnj xwib8y2 x1g0dm76",
+          "text": "What's on your mind, AI Developer India?",
+          "role": "button"
+        },
+        {
+          "tagName": "body",
+          "id": "",
+          "className": "_6s5d _71pn system-fonts--body sf",
+          "text": "",
+          "role": ""
+        },
+        {
+          "tagName": "body",
+          "id": "",
+          "className": "_6s5d _71pn system-fonts--body sf",
+          "text": "Boost post\nBoost",
+          "role": ""
+        },
+        {
+          "tagName": "body",
+          "id": "",
+          "className": "_6s5d _71pn system-fonts--body sf",
+          "text": "Number of unread notifications\n4\nBoost post\nBoost",
+          "role": ""
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 30,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 31,
+      "action_type": "type_whatsapp_number",
+      "description": "Type WhatsApp number saved for this workflow",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 32,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 33,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "validation_sequence": [
+        {
+          "tagName": "body",
+          "id": "",
+          "className": "_6s5d _71pn system-fonts--body sf",
+          "text": "Number of unread notifications\n4\nBoost post\nAdvantage+ creative\nLeverage Facebook's data to automa",
+          "role": ""
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 34,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 35,
+      "action_type": "type_completion_message",
+      "description": "Type WhatsApp completion body from prior completion step",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 36,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 37,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "validation_sequence": [
+        {
+          "tagName": "body",
+          "id": "",
+          "className": "_6s5d _71pn system-fonts--body sf",
+          "text": "",
+          "role": ""
+        }
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 38,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 39,
+      "action_type": "close_chrome",
+      "description": "Close Google Chrome (quit browser)",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 40,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    }
+  ],
+  "automation": {
+    "enabled": false,
+    "mode": "daily",
+    "interval_minutes": 5,
+    "interval_hours": 24,
+    "daily_time": "21:00",
+    "weekly_times": {
+      "mon": "21:00",
+      "tue": "",
+      "wed": "",
+      "thu": "",
+      "fri": "",
+      "sat": "",
+      "sun": ""
+    },
+    "topics_pending": [],
+    "topics_completed": [],
+    "topic_seed": "",
+    "whatsapp_number": "919505009699",
+    "auto_generate_topics": false,
+    "auto_last_error": "",
+    "next_run_at": "",
+    "last_run_at": "",
+    "in_progress_topic": "",
+    "in_progress_day": 0,
+    "in_progress_started_at": "",
+    "scheduler_run_count": 0,
+    "media_plan": {
+      "enabled": false,
+      "campaign_length_days": 30,
+      "mode": "uploaded_30",
+      "review_required": true,
+      "image_source": "uploaded",
+      "video_source": "uploaded",
+      "batch_size": 7,
+      "platforms": [
+        "instagram"
+      ],
+      "topic_seed": "",
+      "industry": ""
+    },
+    "campaign_days": [
+      {
+        "day_index": 1,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 2,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 3,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 4,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 5,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 6,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 7,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 8,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 9,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 10,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 11,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 12,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 13,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 14,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 15,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 16,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 17,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 18,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 19,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 20,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 21,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 22,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 23,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 24,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 25,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 26,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 27,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 28,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 29,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 30,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      }
+    ]
+  },
+  "cloned_from": "Facebook_Post",
+  "cloned_at": "2026-04-27T17:15:37.722735Z",
+  "version": "2.1"
+}

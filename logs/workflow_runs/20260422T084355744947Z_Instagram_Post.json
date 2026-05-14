@@ -1,0 +1,99 @@
+{
+  "audited_at": "2026-04-22T08:43:55.745000Z",
+  "workflow_name": "Instagram_Post",
+  "dry_run": false,
+  "total_steps": 11,
+  "ok_steps": 11,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_chrome",
+      "status": "ok",
+      "started_at": "2026-04-22T08:43:19.062071Z",
+      "finished_at": "2026-04-22T08:43:23.200341Z",
+      "duration_ms": 4138
+    },
+    {
+      "step": 2,
+      "action": "type",
+      "status": "ok",
+      "started_at": "2026-04-22T08:43:23.203344Z",
+      "finished_at": "2026-04-22T08:43:27.150341Z",
+      "duration_ms": 3946
+    },
+    {
+      "step": 3,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-22T08:43:27.150386Z",
+      "finished_at": "2026-04-22T08:43:30.179706Z",
+      "duration_ms": 3029
+    },
+    {
+      "step": 4,
+      "action": "maximize",
+      "status": "ok",
+      "started_at": "2026-04-22T08:43:30.179737Z",
+      "finished_at": "2026-04-22T08:43:32.110512Z",
+      "duration_ms": 1930
+    },
+    {
+      "step": 5,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-22T08:43:32.110560Z",
+      "finished_at": "2026-04-22T08:43:38.925142Z",
+      "duration_ms": 6814
+    },
+    {
+      "step": 6,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-22T08:43:38.925226Z",
+      "finished_at": "2026-04-22T08:43:41.220978Z",
+      "duration_ms": 2295
+    },
+    {
+      "step": 7,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-22T08:43:41.221026Z",
+      "finished_at": "2026-04-22T08:43:44.259897Z",
+      "duration_ms": 3038
+    },
+    {
+      "step": 8,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-22T08:43:44.259977Z",
+      "finished_at": "2026-04-22T08:43:46.379039Z",
+      "duration_ms": 2119
+    },
+    {
+      "step": 9,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-22T08:43:46.379113Z",
+      "finished_at": "2026-04-22T08:43:49.413304Z",
+      "duration_ms": 3034
+    },
+    {
+      "step": 10,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-22T08:43:49.413341Z",
+      "finished_at": "2026-04-22T08:43:51.536717Z",
+      "duration_ms": 2123
+    },
+    {
+      "step": 11,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-22T08:43:51.536775Z",
+      "finished_at": "2026-04-22T08:43:54.583196Z",
+      "duration_ms": 3046
+    }
+  ]
+}

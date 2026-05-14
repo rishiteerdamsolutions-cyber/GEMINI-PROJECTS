@@ -1,0 +1,605 @@
+{
+  "workflow_name": "Ffffffffffffffffffff",
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "click",
+      "description": "button \"\ud83d\udcbe Save Draft\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    }
+  ],
+  "taught_at": "2026-04-28T19:05:34.088028",
+  "total_steps": 1,
+  "automation": {
+    "enabled": false,
+    "mode": "daily",
+    "interval_minutes": 5,
+    "interval_hours": 24,
+    "daily_time": "21:00",
+    "weekly_times": {
+      "mon": "21:00",
+      "tue": "",
+      "wed": "",
+      "thu": "",
+      "fri": "",
+      "sat": "",
+      "sun": ""
+    },
+    "topics_pending": [],
+    "topics_completed": [],
+    "topic_seed": "",
+    "whatsapp_number": "",
+    "auto_generate_topics": false,
+    "auto_last_error": "",
+    "next_run_at": "",
+    "last_run_at": "",
+    "in_progress_topic": "",
+    "in_progress_day": 0,
+    "in_progress_started_at": "",
+    "scheduler_run_count": 0,
+    "media_plan": {
+      "enabled": false,
+      "campaign_length_days": 30,
+      "mode": "uploaded_30",
+      "review_required": true,
+      "image_source": "uploaded",
+      "video_source": "uploaded",
+      "batch_size": 7,
+      "platforms": [
+        "instagram"
+      ],
+      "topic_seed": "",
+      "industry": ""
+    },
+    "campaign_days": [
+      {
+        "day_index": 1,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 2,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 3,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 4,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 5,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 6,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 7,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 8,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 9,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 10,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 11,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 12,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 13,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 14,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 15,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 16,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 17,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 18,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 19,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 20,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 21,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 22,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 23,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 24,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 25,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 26,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 27,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 28,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 29,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 30,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      }
+    ]
+  },
+  "version": "2.1"
+}

@@ -1,0 +1,69 @@
+{
+  "audited_at": "2026-04-20T19:07:16.439745Z",
+  "workflow_name": "X_post",
+  "dry_run": false,
+  "total_steps": 7,
+  "ok_steps": 5,
+  "error_steps": 2,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_chrome",
+      "status": "ok",
+      "started_at": "2026-04-20T19:06:45.538092Z",
+      "finished_at": "2026-04-20T19:06:49.675962Z",
+      "duration_ms": 4137
+    },
+    {
+      "step": 2,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:06:49.676142Z",
+      "finished_at": "2026-04-20T19:06:56.511352Z",
+      "duration_ms": 6835
+    },
+    {
+      "step": 3,
+      "action": "maximize",
+      "status": "ok",
+      "started_at": "2026-04-20T19:06:56.511447Z",
+      "finished_at": "2026-04-20T19:06:58.445952Z",
+      "duration_ms": 1934
+    },
+    {
+      "step": 4,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:06:58.445990Z",
+      "finished_at": "2026-04-20T19:07:05.279252Z",
+      "duration_ms": 6833
+    },
+    {
+      "step": 5,
+      "action": "type",
+      "status": "ok",
+      "started_at": "2026-04-20T19:07:05.279332Z",
+      "finished_at": "2026-04-20T19:07:09.257121Z",
+      "duration_ms": 3977
+    },
+    {
+      "step": 6,
+      "action": "press_enter",
+      "status": "error",
+      "started_at": "2026-04-20T19:07:09.257260Z",
+      "finished_at": "2026-04-20T19:07:09.979003Z",
+      "duration_ms": 721,
+      "error": "PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED."
+    },
+    {
+      "step": 7,
+      "action": "wait",
+      "status": "error",
+      "started_at": "2026-04-20T19:07:09.979064Z",
+      "finished_at": "2026-04-20T19:07:15.283267Z",
+      "duration_ms": 5304,
+      "error": "Run stopped by user"
+    }
+  ]
+}

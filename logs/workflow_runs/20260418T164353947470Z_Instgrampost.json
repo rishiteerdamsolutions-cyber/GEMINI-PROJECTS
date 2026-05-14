@@ -1,0 +1,136 @@
+{
+  "audited_at": "2026-04-18T16:43:53.947636Z",
+  "workflow_name": "Instgrampost",
+  "dry_run": true,
+  "total_steps": 25,
+  "ok_steps": 25,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_chrome",
+      "status": "dry_run"
+    },
+    {
+      "step": 2,
+      "action": "type",
+      "status": "dry_run"
+    },
+    {
+      "step": 3,
+      "action": "press_enter",
+      "status": "dry_run"
+    },
+    {
+      "step": 4,
+      "action": "maximize",
+      "status": "dry_run"
+    },
+    {
+      "step": 5,
+      "action": "wait",
+      "status": "dry_run"
+    },
+    {
+      "step": 6,
+      "action": "press_tab",
+      "status": "dry_run"
+    },
+    {
+      "step": 7,
+      "action": "press_enter",
+      "status": "dry_run"
+    },
+    {
+      "step": 8,
+      "action": "press_tab",
+      "status": "dry_run"
+    },
+    {
+      "step": 9,
+      "action": "press_enter",
+      "status": "dry_run"
+    },
+    {
+      "step": 10,
+      "action": "press_tab",
+      "status": "dry_run"
+    },
+    {
+      "step": 11,
+      "action": "press_enter",
+      "status": "dry_run"
+    },
+    {
+      "step": 12,
+      "action": "upload",
+      "status": "dry_run"
+    },
+    {
+      "step": 13,
+      "action": "press_arrow_right",
+      "status": "dry_run"
+    },
+    {
+      "step": 14,
+      "action": "press_enter",
+      "status": "dry_run"
+    },
+    {
+      "step": 15,
+      "action": "press_tab",
+      "status": "dry_run"
+    },
+    {
+      "step": 16,
+      "action": "press_enter",
+      "status": "dry_run"
+    },
+    {
+      "step": 17,
+      "action": "press_tab",
+      "status": "dry_run"
+    },
+    {
+      "step": 18,
+      "action": "press_enter",
+      "status": "dry_run"
+    },
+    {
+      "step": 19,
+      "action": "press_tab",
+      "status": "dry_run"
+    },
+    {
+      "step": 20,
+      "action": "press_enter",
+      "status": "dry_run"
+    },
+    {
+      "step": 21,
+      "action": "press_tab",
+      "status": "dry_run"
+    },
+    {
+      "step": 22,
+      "action": "press_enter",
+      "status": "dry_run"
+    },
+    {
+      "step": 23,
+      "action": "press_tab",
+      "status": "dry_run"
+    },
+    {
+      "step": 24,
+      "action": "press_enter",
+      "status": "dry_run"
+    },
+    {
+      "step": 25,
+      "action": "close_chrome",
+      "status": "dry_run"
+    }
+  ]
+}

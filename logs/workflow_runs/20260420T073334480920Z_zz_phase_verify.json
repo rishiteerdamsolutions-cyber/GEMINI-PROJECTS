@@ -1,0 +1,27 @@
+{
+  "audited_at": "2026-04-20T07:33:34.481369Z",
+  "workflow_name": "zz_phase_verify",
+  "dry_run": true,
+  "total_steps": 2,
+  "ok_steps": 2,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "type",
+      "status": "dry_run",
+      "started_at": "2026-04-20T07:33:33.087539Z",
+      "finished_at": "2026-04-20T07:33:33.087550Z",
+      "duration_ms": 0
+    },
+    {
+      "step": 2,
+      "action": "wait",
+      "status": "dry_run",
+      "started_at": "2026-04-20T07:33:33.189351Z",
+      "finished_at": "2026-04-20T07:33:33.189426Z",
+      "duration_ms": 0
+    }
+  ]
+}

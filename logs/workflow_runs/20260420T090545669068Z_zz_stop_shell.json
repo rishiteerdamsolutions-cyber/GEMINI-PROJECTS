@@ -1,0 +1,20 @@
+{
+  "audited_at": "2026-04-20T09:05:45.669290Z",
+  "workflow_name": "zz_stop_shell",
+  "dry_run": false,
+  "total_steps": 1,
+  "ok_steps": 0,
+  "error_steps": 1,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "shell",
+      "status": "error",
+      "started_at": "2026-04-20T09:05:36.321228Z",
+      "finished_at": "2026-04-20T09:05:44.465362Z",
+      "duration_ms": 8144,
+      "error": "Run stopped by user"
+    }
+  ]
+}

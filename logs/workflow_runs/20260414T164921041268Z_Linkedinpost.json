@@ -1,0 +1,61 @@
+{
+  "audited_at": "2026-04-14T16:49:21.042119Z",
+  "workflow_name": "Linkedinpost",
+  "dry_run": false,
+  "total_steps": 10,
+  "ok_steps": 10,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_chrome",
+      "status": "ok"
+    },
+    {
+      "step": 2,
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step": 3,
+      "action": "press_enter",
+      "status": "ok"
+    },
+    {
+      "step": 4,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 5,
+      "action": "maximize",
+      "status": "ok"
+    },
+    {
+      "step": 6,
+      "action": "press_tab",
+      "status": "ok"
+    },
+    {
+      "step": 7,
+      "action": "press_enter",
+      "status": "ok"
+    },
+    {
+      "step": 8,
+      "action": "ai_type",
+      "status": "ok"
+    },
+    {
+      "step": 9,
+      "action": "press_tab",
+      "status": "ok"
+    },
+    {
+      "step": 10,
+      "action": "press_enter",
+      "status": "ok"
+    }
+  ]
+}

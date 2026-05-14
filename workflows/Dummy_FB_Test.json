@@ -1,0 +1,904 @@
+{
+  "workflow_name": "Dummy_FB_Test",
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "click",
+      "description": "body \"\ud83e\uddea Facebook Test\r\n+1 Reels Nav\r\n\u22121 Poll Btn\r\n+2 AI Banner\r\n\u21ba Reset\r\nf\r\nFacebook\r\nTab count to compose: 31\r\nT\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 2,
+      "action_type": "click",
+      "description": "a \"\ud83c\udfe0 Home\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 3,
+      "action_type": "click",
+      "description": "a \"\ud83d\udc65 Friends\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 4,
+      "action_type": "click",
+      "description": "a \"\ud83d\udcfa Watch\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 5,
+      "action_type": "click",
+      "description": "a \"\ud83c\udfea Marketplace\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 6,
+      "action_type": "click",
+      "description": "a \"\ud83c\udfae Gaming\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 7,
+      "action_type": "click",
+      "description": "a \"\ud83d\udd14 Notifications\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 8,
+      "action_type": "click",
+      "description": "a \"\u2795 Create\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 9,
+      "action_type": "click",
+      "description": "a \"\ud83d\udd3d Account Menu\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 10,
+      "action_type": "click",
+      "description": "a \"\ud83d\udc64 Profile\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 11,
+      "action_type": "click",
+      "description": "a \"\ud83d\udc65 Groups\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 12,
+      "action_type": "click",
+      "description": "a \"\ud83c\udfac Reels\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 13,
+      "action_type": "click",
+      "description": "a \"\ud83d\udcbe Saved\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 14,
+      "action_type": "click",
+      "description": "a \"\ud83d\udcc4 Pages\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 15,
+      "action_type": "click",
+      "description": "a \"\ud83d\udecd\ufe0f Offers\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 16,
+      "action_type": "click",
+      "description": "a \"\u2795 Add Story\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 17,
+      "action_type": "click",
+      "description": "a \"\ud83d\udfe2 Alice\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 18,
+      "action_type": "click",
+      "description": "a \"\ud83d\udfe1 Carol\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 19,
+      "action_type": "click",
+      "description": "a \"\ud83d\udfe3 Dave\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 20,
+      "action_type": "click",
+      "description": "a \"\ud83d\udcf7 Photo/Video\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 21,
+      "action_type": "click",
+      "description": "a \"\ud83c\udfa5 Live Video\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 22,
+      "action_type": "click",
+      "description": "a \"\ud83d\ude0a Feeling/Activity\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 23,
+      "action_type": "click",
+      "description": "a \"\ud83c\udff7\ufe0f Tag Friends\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 24,
+      "action_type": "click",
+      "description": "button \"\u270f\ufe0f What's on your mind? \u2190 TAB 31\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    }
+  ],
+  "taught_at": "2026-04-28T18:13:43.276900",
+  "total_steps": 24,
+  "automation": {
+    "enabled": false,
+    "mode": "daily",
+    "interval_minutes": 5,
+    "interval_hours": 24,
+    "daily_time": "21:00",
+    "weekly_times": {
+      "mon": "21:00",
+      "tue": "",
+      "wed": "",
+      "thu": "",
+      "fri": "",
+      "sat": "",
+      "sun": ""
+    },
+    "topics_pending": [],
+    "topics_completed": [],
+    "topic_seed": "",
+    "whatsapp_number": "",
+    "auto_generate_topics": false,
+    "auto_last_error": "",
+    "next_run_at": "",
+    "last_run_at": "",
+    "in_progress_topic": "",
+    "in_progress_day": 0,
+    "in_progress_started_at": "",
+    "scheduler_run_count": 0,
+    "media_plan": {
+      "enabled": false,
+      "campaign_length_days": 30,
+      "mode": "uploaded_30",
+      "review_required": true,
+      "image_source": "uploaded",
+      "video_source": "uploaded",
+      "batch_size": 7,
+      "platforms": [
+        "instagram"
+      ],
+      "topic_seed": "",
+      "industry": ""
+    },
+    "campaign_days": [
+      {
+        "day_index": 1,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 2,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 3,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 4,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 5,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 6,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 7,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 8,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 9,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 10,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 11,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 12,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 13,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 14,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 15,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 16,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 17,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 18,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 19,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 20,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 21,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 22,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 23,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 24,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 25,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 26,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 27,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 28,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 29,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 30,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      }
+    ]
+  },
+  "version": "2.1"
+}

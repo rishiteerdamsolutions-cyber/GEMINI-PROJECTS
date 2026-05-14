@@ -1,0 +1,83 @@
+{
+  "audited_at": "2026-04-20T17:01:29.118995Z",
+  "workflow_name": "Linkedin_Post",
+  "dry_run": false,
+  "total_steps": 9,
+  "ok_steps": 9,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_chrome",
+      "status": "ok",
+      "started_at": "2026-04-20T17:00:40.460239Z",
+      "finished_at": "2026-04-20T17:00:44.731363Z",
+      "duration_ms": 4271
+    },
+    {
+      "step": 2,
+      "action": "type",
+      "status": "ok",
+      "started_at": "2026-04-20T17:00:44.731543Z",
+      "finished_at": "2026-04-20T17:00:48.691468Z",
+      "duration_ms": 3959
+    },
+    {
+      "step": 3,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-20T17:00:48.691600Z",
+      "finished_at": "2026-04-20T17:00:51.729675Z",
+      "duration_ms": 3038
+    },
+    {
+      "step": 4,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T17:00:51.729721Z",
+      "finished_at": "2026-04-20T17:01:08.718186Z",
+      "duration_ms": 16988
+    },
+    {
+      "step": 5,
+      "action": "maximize",
+      "status": "ok",
+      "started_at": "2026-04-20T17:01:08.718270Z",
+      "finished_at": "2026-04-20T17:01:10.648476Z",
+      "duration_ms": 1930
+    },
+    {
+      "step": 6,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-20T17:01:10.648558Z",
+      "finished_at": "2026-04-20T17:01:13.567834Z",
+      "duration_ms": 2919
+    },
+    {
+      "step": 7,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-20T17:01:13.567904Z",
+      "finished_at": "2026-04-20T17:01:16.603010Z",
+      "duration_ms": 3035
+    },
+    {
+      "step": 8,
+      "action": "ai_type",
+      "status": "ok",
+      "started_at": "2026-04-20T17:01:16.603089Z",
+      "finished_at": "2026-04-20T17:01:25.663617Z",
+      "duration_ms": 9060
+    },
+    {
+      "step": 9,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-20T17:01:25.663755Z",
+      "finished_at": "2026-04-20T17:01:27.965229Z",
+      "duration_ms": 2301
+    }
+  ]
+}

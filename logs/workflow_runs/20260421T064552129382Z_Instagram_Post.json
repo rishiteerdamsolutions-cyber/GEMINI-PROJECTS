@@ -1,0 +1,363 @@
+{
+  "audited_at": "2026-04-21T06:45:52.129529Z",
+  "workflow_name": "Instagram_Post",
+  "dry_run": false,
+  "total_steps": 44,
+  "ok_steps": 44,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_chrome",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:10.172616Z",
+      "finished_at": "2026-04-21T06:43:14.256399Z",
+      "duration_ms": 4083
+    },
+    {
+      "step": 2,
+      "action": "type",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:14.256582Z",
+      "finished_at": "2026-04-21T06:43:18.224070Z",
+      "duration_ms": 3967
+    },
+    {
+      "step": 3,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:18.224155Z",
+      "finished_at": "2026-04-21T06:43:21.255920Z",
+      "duration_ms": 3031
+    },
+    {
+      "step": 4,
+      "action": "maximize",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:21.255953Z",
+      "finished_at": "2026-04-21T06:43:23.186091Z",
+      "duration_ms": 1930
+    },
+    {
+      "step": 5,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:23.186120Z",
+      "finished_at": "2026-04-21T06:43:30.010647Z",
+      "duration_ms": 6824
+    },
+    {
+      "step": 6,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:30.010727Z",
+      "finished_at": "2026-04-21T06:43:32.306695Z",
+      "duration_ms": 2295
+    },
+    {
+      "step": 7,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:32.306768Z",
+      "finished_at": "2026-04-21T06:43:35.342154Z",
+      "duration_ms": 3035
+    },
+    {
+      "step": 8,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:35.342231Z",
+      "finished_at": "2026-04-21T06:43:37.456786Z",
+      "duration_ms": 2114
+    },
+    {
+      "step": 9,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:37.456859Z",
+      "finished_at": "2026-04-21T06:43:40.490120Z",
+      "duration_ms": 3033
+    },
+    {
+      "step": 10,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:40.490240Z",
+      "finished_at": "2026-04-21T06:43:42.616391Z",
+      "duration_ms": 2126
+    },
+    {
+      "step": 11,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:42.616468Z",
+      "finished_at": "2026-04-21T06:43:45.645712Z",
+      "duration_ms": 3029
+    },
+    {
+      "step": 12,
+      "action": "upload",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:45.645739Z",
+      "finished_at": "2026-04-21T06:43:45.645773Z",
+      "duration_ms": 0
+    },
+    {
+      "step": 13,
+      "action": "press_arrow_right",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:45.645779Z",
+      "finished_at": "2026-04-21T06:43:47.792805Z",
+      "duration_ms": 2147
+    },
+    {
+      "step": 14,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:47.792881Z",
+      "finished_at": "2026-04-21T06:43:50.842986Z",
+      "duration_ms": 3050
+    },
+    {
+      "step": 15,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:50.843107Z",
+      "finished_at": "2026-04-21T06:43:53.005167Z",
+      "duration_ms": 2162
+    },
+    {
+      "step": 16,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:53.005243Z",
+      "finished_at": "2026-04-21T06:43:56.053812Z",
+      "duration_ms": 3048
+    },
+    {
+      "step": 17,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:56.053891Z",
+      "finished_at": "2026-04-21T06:43:58.353966Z",
+      "duration_ms": 2300
+    },
+    {
+      "step": 18,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:43:58.354045Z",
+      "finished_at": "2026-04-21T06:44:01.383684Z",
+      "duration_ms": 3029
+    },
+    {
+      "step": 19,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:01.383761Z",
+      "finished_at": "2026-04-21T06:44:03.657200Z",
+      "duration_ms": 2273
+    },
+    {
+      "step": 20,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:03.657277Z",
+      "finished_at": "2026-04-21T06:44:06.700821Z",
+      "duration_ms": 3043
+    },
+    {
+      "step": 21,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:06.700901Z",
+      "finished_at": "2026-04-21T06:44:08.855416Z",
+      "duration_ms": 2154
+    },
+    {
+      "step": 22,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:08.855497Z",
+      "finished_at": "2026-04-21T06:44:11.875681Z",
+      "duration_ms": 3020
+    },
+    {
+      "step": 23,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:11.875742Z",
+      "finished_at": "2026-04-21T06:44:13.970025Z",
+      "duration_ms": 2094
+    },
+    {
+      "step": 24,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:13.970100Z",
+      "finished_at": "2026-04-21T06:44:16.917890Z",
+      "duration_ms": 2947
+    },
+    {
+      "step": 25,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:16.917965Z",
+      "finished_at": "2026-04-21T06:44:28.671616Z",
+      "duration_ms": 11753
+    },
+    {
+      "step": 26,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:28.671704Z",
+      "finished_at": "2026-04-21T06:44:30.742208Z",
+      "duration_ms": 2070
+    },
+    {
+      "step": 27,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:30.742282Z",
+      "finished_at": "2026-04-21T06:44:33.689137Z",
+      "duration_ms": 2946
+    },
+    {
+      "step": 28,
+      "action": "completion_message",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:33.689171Z",
+      "finished_at": "2026-04-21T06:44:35.402718Z",
+      "duration_ms": 1713
+    },
+    {
+      "step": 29,
+      "action": "close_chrome",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:35.402745Z",
+      "finished_at": "2026-04-21T06:44:37.958233Z",
+      "duration_ms": 2555
+    },
+    {
+      "step": 30,
+      "action": "open_chrome",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:37.958290Z",
+      "finished_at": "2026-04-21T06:44:42.037547Z",
+      "duration_ms": 4079
+    },
+    {
+      "step": 31,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:42.037702Z",
+      "finished_at": "2026-04-21T06:44:48.851009Z",
+      "duration_ms": 6813
+    },
+    {
+      "step": 32,
+      "action": "type",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:48.851095Z",
+      "finished_at": "2026-04-21T06:44:53.575845Z",
+      "duration_ms": 4724
+    },
+    {
+      "step": 33,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:53.575936Z",
+      "finished_at": "2026-04-21T06:44:56.604574Z",
+      "duration_ms": 3028
+    },
+    {
+      "step": 34,
+      "action": "maximize",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:56.604611Z",
+      "finished_at": "2026-04-21T06:44:58.520737Z",
+      "duration_ms": 1916
+    },
+    {
+      "step": 35,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-21T06:44:58.520781Z",
+      "finished_at": "2026-04-21T06:45:10.443043Z",
+      "duration_ms": 11922
+    },
+    {
+      "step": 36,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-21T06:45:10.443125Z",
+      "finished_at": "2026-04-21T06:45:13.434574Z",
+      "duration_ms": 2991
+    },
+    {
+      "step": 37,
+      "action": "press_space",
+      "status": "ok",
+      "started_at": "2026-04-21T06:45:13.434721Z",
+      "finished_at": "2026-04-21T06:45:16.452419Z",
+      "duration_ms": 3017
+    },
+    {
+      "step": 38,
+      "action": "type_whatsapp_number",
+      "status": "ok",
+      "started_at": "2026-04-21T06:45:16.452499Z",
+      "finished_at": "2026-04-21T06:45:21.153696Z",
+      "duration_ms": 4701
+    },
+    {
+      "step": 39,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:45:21.153880Z",
+      "finished_at": "2026-04-21T06:45:24.176929Z",
+      "duration_ms": 3023
+    },
+    {
+      "step": 40,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-21T06:45:24.176975Z",
+      "finished_at": "2026-04-21T06:45:36.092340Z",
+      "duration_ms": 11915
+    },
+    {
+      "step": 41,
+      "action": "type_completion_message",
+      "status": "ok",
+      "started_at": "2026-04-21T06:45:36.092437Z",
+      "finished_at": "2026-04-21T06:45:40.743922Z",
+      "duration_ms": 4651
+    },
+    {
+      "step": 42,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-21T06:45:40.744040Z",
+      "finished_at": "2026-04-21T06:45:43.701422Z",
+      "duration_ms": 2957
+    },
+    {
+      "step": 43,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-21T06:45:43.701466Z",
+      "finished_at": "2026-04-21T06:45:48.425378Z",
+      "duration_ms": 4723
+    },
+    {
+      "step": 44,
+      "action": "close_chrome",
+      "status": "ok",
+      "started_at": "2026-04-21T06:45:48.425462Z",
+      "finished_at": "2026-04-21T06:45:50.978624Z",
+      "duration_ms": 2553
+    }
+  ]
+}

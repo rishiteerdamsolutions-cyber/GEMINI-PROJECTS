@@ -1,0 +1,12 @@
+{
+  "report_id": "20949925",
+  "timestamp": "2026-04-30 23:18:45",
+  "machine_id": "7f36d49b78844df4",
+  "trigger": "lucky_green",
+  "step": 0,
+  "expected": {},
+  "actual": {},
+  "drift_map": [],
+  "extra_notes": "type_steps=[]",
+  "os": "Darwin"
+}

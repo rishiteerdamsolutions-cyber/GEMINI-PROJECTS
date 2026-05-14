@@ -1,0 +1,656 @@
+{
+  "workflow_name": "Instagram_Post",
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 2,
+      "action_type": "press_tab",
+      "description": "Press Tab x8",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 8,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 3,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 4,
+      "action_type": "press_tab",
+      "description": "Press Tab x1",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 1,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 5,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 6,
+      "action_type": "press_tab",
+      "description": "Press Tab x1",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 1,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 7,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 8,
+      "action_type": "upload",
+      "description": "Upload 1 image(s)",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "upload_asset_ids": [
+        "upl_20260417182702_14e88e5e7674"
+      ],
+      "upload_filenames": [
+        "A-logo-transparent.png"
+      ],
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 9,
+      "action_type": "press_arrow_right",
+      "description": "Press Right Arrow x1",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 1,
+      "tab_press_increment": 1,
+      "repeat_scale_campaign_day": true,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 10,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 11,
+      "action_type": "press_tab",
+      "description": "Press Tab x3",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 3,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 12,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 13,
+      "action_type": "press_tab",
+      "description": "Press Tab x8",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 8,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 14,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 15,
+      "action_type": "press_tab",
+      "description": "Press Tab x7",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 7,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 16,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 17,
+      "action_type": "press_tab",
+      "description": "Press Tab x2",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 2,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 18,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 19,
+      "action_type": "press_tab",
+      "description": "Press Tab x5",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 5,
+      "direct_jump": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 20,
+      "action_type": "wait",
+      "description": "Wait 3s \u2014 Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 3.0,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 21,
+      "action_type": "ai_type",
+      "description": "AI: Write a high-engagement Instagram caption about Cusear\u2122 (Computer Use Automation Routine) focusin...",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "ai_prompt": "Write a high-engagement Instagram caption about Cusear\u2122 (Computer Use Automation Routine) focusing on automation of daily posting.\nStructure Requirements:\nFirst Paragraph (The Hook): Start with a bold or relatable statement about posting every day or staying consistent. Keep it under 25\u201330 words.\nHashtags: Immediately after the first paragraph, include 3\u20135 relevant hashtags (e.g., #Automation #ContentCreation #AI #SocialMediaGrowth #Consistency).\nBody Paragraphs: Write 2 short additional paragraphs. The second should highlight a hidden benefit such as fresh content generation or human-like posting behavior. The third should be a Call to Conversation asking followers about their posting habits or struggles.\nTone & Style:\nKeep it modern, slightly casual, and engaging.\nEach paragraph should have a one-line gap.\nEnd with a question.",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 22,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 23,
+      "action_type": "press_tab",
+      "description": "Press Tab x9",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 9,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 24,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 25,
+      "action_type": "wait",
+      "description": "Wait 10s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 10.0,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 26,
+      "action_type": "press_tab",
+      "description": "Press Tab x1",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 1,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 27,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 28,
+      "action_type": "completion_message",
+      "description": "Output completion text (same as link body); copy message; no browser",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 29,
+      "action_type": "close_chrome",
+      "description": "Close Google Chrome (quit browser)",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 30,
+      "action_type": "open_chrome",
+      "description": "Open Google Chrome",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 31,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 32,
+      "action_type": "type",
+      "description": "https://web.whatsapp.com",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "type_text": "https://web.whatsapp.com",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 33,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 34,
+      "action_type": "maximize",
+      "description": "Maximize active window",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 35,
+      "action_type": "wait",
+      "description": "Wait 10s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 10.0,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 36,
+      "action_type": "press_tab",
+      "description": "Press Tab x4",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 4,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 37,
+      "action_type": "press_space",
+      "description": "Press Space key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 38,
+      "action_type": "type_whatsapp_number",
+      "description": "Type WhatsApp number saved for this workflow",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 39,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 40,
+      "action_type": "wait",
+      "description": "Wait 10s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 10.0,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 41,
+      "action_type": "type_completion_message",
+      "description": "Type WhatsApp completion body from prior completion step",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 42,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 43,
+      "action_type": "wait",
+      "description": "Wait 3s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 3.0,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 44,
+      "action_type": "close_chrome",
+      "description": "Close Google Chrome (quit browser)",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    }
+  ],
+  "taught_at": "2026-04-15T09:38:27.443171",
+  "total_steps": 44,
+  "automation": {
+    "enabled": false,
+    "mode": "minutes",
+    "interval_minutes": 2,
+    "interval_hours": 24,
+    "daily_time": "12:04",
+    "weekly_times": {
+      "mon": "21:00",
+      "tue": "",
+      "wed": "",
+      "thu": "",
+      "fri": "",
+      "sat": "",
+      "sun": ""
+    },
+    "topics_pending": [],
+    "topics_completed": [
+      {
+        "topic": "Harnessing AI Tools for Enhanced Productivity",
+        "day_index": null,
+        "completed_at": "2026-04-18T07:41:55.451973Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "",
+        "day_index": null,
+        "completed_at": "2026-04-18T08:10:16.947906Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "",
+        "day_index": null,
+        "completed_at": "2026-04-18T08:16:34.083683Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "",
+        "day_index": null,
+        "completed_at": "2026-04-18T08:22:51.655219Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "",
+        "day_index": null,
+        "completed_at": "2026-04-18T08:29:09.027709Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "",
+        "day_index": null,
+        "completed_at": "2026-04-18T08:35:33.484146Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "",
+        "day_index": null,
+        "completed_at": "2026-04-18T08:45:38.769232Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "",
+        "day_index": null,
+        "completed_at": "2026-04-18T08:51:59.402073Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "",
+        "day_index": null,
+        "completed_at": "2026-04-21T06:41:09.861490Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "",
+        "day_index": null,
+        "completed_at": "2026-04-21T06:45:52.132085Z",
+        "status": "ok",
+        "error": ""
+      }
+    ],
+    "topic_seed": "",
+    "auto_generate_topics": false,
+    "auto_last_error": "",
+    "next_run_at": "",
+    "last_run_at": "2026-04-21T12:15:52.132092",
+    "in_progress_topic": "",
+    "in_progress_day": 0,
+    "media_plan": {
+      "enabled": true,
+      "campaign_length_days": 1,
+      "mode": "uploaded_30",
+      "review_required": true,
+      "image_source": "ai",
+      "video_source": "uploaded",
+      "batch_size": 7,
+      "platforms": [
+        "instagram"
+      ],
+      "topic_seed": "",
+      "industry": ""
+    },
+    "campaign_days": [
+      {
+        "day_index": 1,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      }
+    ],
+    "whatsapp_number": "919966691663",
+    "scheduler_run_count": 2,
+    "in_progress_started_at": ""
+  },
+  "version": "2.1"
+}

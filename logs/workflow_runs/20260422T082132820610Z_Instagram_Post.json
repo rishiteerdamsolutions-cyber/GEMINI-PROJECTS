@@ -1,0 +1,59 @@
+{
+  "audited_at": "2026-04-22T08:21:32.820672Z",
+  "workflow_name": "Instagram_Post",
+  "dry_run": false,
+  "total_steps": 6,
+  "ok_steps": 6,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_chrome",
+      "status": "ok",
+      "started_at": "2026-04-22T08:21:09.525305Z",
+      "finished_at": "2026-04-22T08:21:13.618226Z",
+      "duration_ms": 4092
+    },
+    {
+      "step": 2,
+      "action": "type",
+      "status": "ok",
+      "started_at": "2026-04-22T08:21:13.618397Z",
+      "finished_at": "2026-04-22T08:21:17.576519Z",
+      "duration_ms": 3958
+    },
+    {
+      "step": 3,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-22T08:21:17.576625Z",
+      "finished_at": "2026-04-22T08:21:20.612633Z",
+      "duration_ms": 3036
+    },
+    {
+      "step": 4,
+      "action": "maximize",
+      "status": "ok",
+      "started_at": "2026-04-22T08:21:20.612678Z",
+      "finished_at": "2026-04-22T08:21:22.542011Z",
+      "duration_ms": 1929
+    },
+    {
+      "step": 5,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-22T08:21:22.542084Z",
+      "finished_at": "2026-04-22T08:21:29.360182Z",
+      "duration_ms": 6818
+    },
+    {
+      "step": 6,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-22T08:21:29.360284Z",
+      "finished_at": "2026-04-22T08:21:31.665682Z",
+      "duration_ms": 2305
+    }
+  ]
+}

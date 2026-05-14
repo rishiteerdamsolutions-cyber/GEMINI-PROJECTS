@@ -1,0 +1,912 @@
+{
+  "workflow_name": "Linkedin_Post",
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "open_chrome",
+      "description": "Open Google Chrome",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 2,
+      "action_type": "type",
+      "description": "https://www.linkedin.com/feed/",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "type_text": "https://www.linkedin.com/feed/"
+    },
+    {
+      "step": 3,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 4,
+      "action_type": "wait",
+      "description": "Wait 15s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 15.0
+    },
+    {
+      "step": 5,
+      "action_type": "maximize",
+      "description": "Maximize active window",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 6,
+      "action_type": "press_tab",
+      "description": "Press Tab x33",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 33
+    },
+    {
+      "step": 7,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 8,
+      "action_type": "ai_type",
+      "description": "AI: LinkedIn post for {{CURRENT_TOPIC}}",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "ai_prompt": "Act as a high-ticket ghostwriter and LinkedIn strategist for an AI tech founder. Convert this topic into an authority-building LinkedIn post.\n\nSTRICT RULES:\n1) Hook must be one line and a true pattern interrupt (bold claim, contrarian angle, or pain-first line). No cliches.\n2) Use human, concrete language. No corporate jargon.\n3) White-space formatting: max 2-3 sentences per paragraph; include short punch lines.\n4) Expert founder tone: write like someone building in the field.\n5) End with one low-friction A/B style question.\n6) Add exactly 3-5 relevant hashtags at the end.\n7) Do NOT mention: likes, comments, shares, engagement bait, algorithm, viral.\n\nTOPIC TO CONVERT: {{CURRENT_TOPIC}}\n\nOutput only the final post text."
+    },
+    {
+      "step": 9,
+      "action_type": "press_tab",
+      "description": "Press Tab x8",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 8
+    },
+    {
+      "step": 10,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 11,
+      "action_type": "close_chrome",
+      "description": "Close Google Chrome (quit browser)",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 12,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0
+    },
+    {
+      "step": 13,
+      "action_type": "open_chrome",
+      "description": "Open Google Chrome",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 14,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0
+    },
+    {
+      "step": 15,
+      "action_type": "type",
+      "description": "https://web.whatsapp.com/",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "type_text": "https://web.whatsapp.com/"
+    },
+    {
+      "step": 16,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 17,
+      "action_type": "maximize",
+      "description": "Maximize active window",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 18,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0
+    },
+    {
+      "step": 19,
+      "action_type": "press_tab",
+      "description": "Press Tab x4",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "tab_count": 4,
+      "direct_jump": false
+    },
+    {
+      "step": 20,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0
+    },
+    {
+      "step": 21,
+      "action_type": "type_whatsapp_number",
+      "description": "Type WhatsApp number saved for this workflow",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 22,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0
+    },
+    {
+      "step": 23,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 24,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0
+    },
+    {
+      "step": 25,
+      "action_type": "type_completion_message",
+      "description": "Type WhatsApp completion body from prior completion step",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 26,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0
+    },
+    {
+      "step": 27,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 28,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0
+    },
+    {
+      "step": 29,
+      "action_type": "close_chrome",
+      "description": "Close Google Chrome (quit browser)",
+      "x": 0,
+      "y": 0,
+      "status": "saved"
+    },
+    {
+      "step": 30,
+      "action_type": "wait",
+      "description": "Wait 5s",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "wait_seconds": 5.0
+    }
+  ],
+  "taught_at": "2026-04-14T15:22:00.169739",
+  "total_steps": 30,
+  "automation": {
+    "enabled": true,
+    "mode": "daily",
+    "interval_minutes": 5,
+    "interval_hours": 24,
+    "daily_time": "21:00",
+    "weekly_times": {
+      "mon": "21:00",
+      "tue": "",
+      "wed": "",
+      "thu": "",
+      "fri": "",
+      "sat": "",
+      "sun": ""
+    },
+    "topics_pending": [
+      "AI in Cybersecurity: Trends Shaping the Future",
+      "Integrating AI into Legacy Systems: Best Practices",
+      "The Role of AI in Supply Chain Optimization",
+      "AI and the Future of Content Creation",
+      "Exploring AI-Enabled Decision Making in Organizations",
+      "Artificial Intelligence in Finance: Trends and Innovations",
+      "The Use of AI in Education: Personalizing Learning Experiences",
+      "AI and the Gig Economy: Transforming Freelance Work",
+      "Future-Proofing Your Career with AI Skills",
+      "How AI is Revolutionizing Product Development",
+      "AI and Diversity: Ensuring Inclusive Algorithms",
+      "The Intersection of AI and IoT: What to Expect",
+      "AI-Powered Market Research: Staying Ahead of Trends",
+      "The Role of AI in Enhancing User Engagement",
+      "Navigating AI Regulations: What Businesses Need to Know",
+      "How Small Businesses Can Leverage AI for Growth",
+      "The Importance of Data Quality in AI Success",
+      "AI in Environmental Sustainability: Innovations for a Greener Future",
+      "Preparing for AI Disruption: Strategies for Businesses",
+      "The Evolution of Conversational AI: Trends to Track"
+    ],
+    "topics_completed": [
+      {
+        "topic": "Harnessing AI for Sustainable Business Practices",
+        "completed_at": "2026-04-14T16:18:32.144945Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "The Rise of AI-Powered Personalization in Marketing",
+        "completed_at": "2026-04-14T16:23:36.788593Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "Exploring AI Ethics: Balancing Innovation and Responsibility",
+        "completed_at": "2026-04-14T16:28:48.837897Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "How AI is Transforming Remote Work Dynamics",
+        "completed_at": "2026-04-14T16:33:54.513807Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "The Future of AI in Healthcare: Innovations and Impacts",
+        "completed_at": "2026-04-14T16:39:09.939568Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "Leveraging AI for Enhanced Customer Experience",
+        "completed_at": "2026-04-14T16:44:14.126543Z",
+        "status": "ok",
+        "error": ""
+      },
+      {
+        "topic": "AI-Driven Data Analytics: Trends to Watch",
+        "completed_at": "2026-04-14T16:49:21.045290Z",
+        "status": "ok",
+        "error": ""
+      }
+    ],
+    "topic_seed": "",
+    "auto_generate_topics": true,
+    "auto_last_error": "",
+    "next_run_at": "2026-04-24T21:00:00",
+    "last_run_at": "2026-04-18T12:45:50.501737",
+    "in_progress_topic": "",
+    "in_progress_day": 0,
+    "media_plan": {
+      "enabled": true,
+      "campaign_length_days": 30,
+      "mode": "uploaded_30",
+      "review_required": true,
+      "image_source": "ai",
+      "video_source": "uploaded",
+      "batch_size": 7,
+      "platforms": [
+        "instagram"
+      ],
+      "topic_seed": "",
+      "industry": ""
+    },
+    "campaign_days": [
+      {
+        "day_index": 1,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 2,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 3,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 4,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 5,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 6,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 7,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 8,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 9,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 10,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 11,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 12,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 13,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 14,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 15,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 16,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 17,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 18,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 19,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 20,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 21,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 22,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 23,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 24,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 25,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 26,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 27,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 28,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 29,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 30,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      }
+    ],
+    "whatsapp_number": "919966691663",
+    "in_progress_started_at": "",
+    "scheduler_run_count": 0
+  }
+}

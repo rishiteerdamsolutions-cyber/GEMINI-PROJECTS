@@ -1,0 +1,10 @@
+{
+  "audited_at": "2026-04-27T10:20:31.807007Z",
+  "workflow_name": "Facebook_Post",
+  "dry_run": false,
+  "total_steps": 0,
+  "ok_steps": 0,
+  "error_steps": 0,
+  "error": "",
+  "steps": []
+}

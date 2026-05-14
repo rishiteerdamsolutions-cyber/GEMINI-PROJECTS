@@ -1,0 +1,108 @@
+{
+  "audited_at": "2026-04-20T19:04:02.331769Z",
+  "workflow_name": "X_post",
+  "dry_run": false,
+  "total_steps": 12,
+  "ok_steps": 11,
+  "error_steps": 1,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_chrome",
+      "status": "ok",
+      "started_at": "2026-04-20T19:03:01.829451Z",
+      "finished_at": "2026-04-20T19:03:06.026006Z",
+      "duration_ms": 4196
+    },
+    {
+      "step": 2,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:03:06.026180Z",
+      "finished_at": "2026-04-20T19:03:12.864714Z",
+      "duration_ms": 6838
+    },
+    {
+      "step": 3,
+      "action": "type",
+      "status": "ok",
+      "started_at": "2026-04-20T19:03:12.864818Z",
+      "finished_at": "2026-04-20T19:03:16.841734Z",
+      "duration_ms": 3976
+    },
+    {
+      "step": 4,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:03:16.841817Z",
+      "finished_at": "2026-04-20T19:03:23.687750Z",
+      "duration_ms": 6845
+    },
+    {
+      "step": 5,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-20T19:03:23.687835Z",
+      "finished_at": "2026-04-20T19:03:26.710770Z",
+      "duration_ms": 3022
+    },
+    {
+      "step": 6,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:03:26.710798Z",
+      "finished_at": "2026-04-20T19:03:33.563600Z",
+      "duration_ms": 6852
+    },
+    {
+      "step": 7,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-20T19:03:33.563688Z",
+      "finished_at": "2026-04-20T19:03:36.044587Z",
+      "duration_ms": 2480
+    },
+    {
+      "step": 8,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:03:36.044647Z",
+      "finished_at": "2026-04-20T19:03:42.881171Z",
+      "duration_ms": 6836
+    },
+    {
+      "step": 9,
+      "action": "ai_type",
+      "status": "ok",
+      "started_at": "2026-04-20T19:03:42.881257Z",
+      "finished_at": "2026-04-20T19:03:50.229899Z",
+      "duration_ms": 7348
+    },
+    {
+      "step": 10,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:03:50.230050Z",
+      "finished_at": "2026-04-20T19:03:57.067167Z",
+      "duration_ms": 6837
+    },
+    {
+      "step": 11,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-20T19:03:57.067281Z",
+      "finished_at": "2026-04-20T19:03:59.416634Z",
+      "duration_ms": 2349
+    },
+    {
+      "step": 12,
+      "action": "wait",
+      "status": "error",
+      "started_at": "2026-04-20T19:03:59.416700Z",
+      "finished_at": "2026-04-20T19:04:01.180675Z",
+      "duration_ms": 1763,
+      "error": "Run stopped by user"
+    }
+  ]
+}

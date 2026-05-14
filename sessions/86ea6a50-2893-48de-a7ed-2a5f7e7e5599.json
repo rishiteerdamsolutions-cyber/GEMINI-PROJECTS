@@ -1,0 +1,32 @@
+{
+  "session_id": "86ea6a50-2893-48de-a7ed-2a5f7e7e5599",
+  "user_email": "agent@local",
+  "workflow_name": "test_wf",
+  "live_url": "",
+  "started_at": "2026-04-07T19:37:18.676475+00:00",
+  "finished_at": "2026-04-07T19:37:18.680544+00:00",
+  "total_duration_s": 0,
+  "total_steps": 2,
+  "success_rate": 1.0,
+  "most_failed_steps": [],
+  "steps": [
+    {
+      "seq": 1,
+      "step_name": "step_1",
+      "status": "SKIP",
+      "duration_seconds": 0,
+      "method": "dry_run",
+      "timestamp": "2026-04-07T19:37:18.679346+00:00",
+      "error": ""
+    },
+    {
+      "seq": 2,
+      "step_name": "step_2",
+      "status": "SKIP",
+      "duration_seconds": 0,
+      "method": "dry_run",
+      "timestamp": "2026-04-07T19:37:18.680316+00:00",
+      "error": ""
+    }
+  ]
+}

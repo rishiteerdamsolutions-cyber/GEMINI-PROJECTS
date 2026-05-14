@@ -1,0 +1,1398 @@
+{
+  "workflow_name": "New_Discovery_Workflow",
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "click",
+      "description": "body \"\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 2,
+      "action_type": "click",
+      "description": "body \"Number of unread notifications\r\n4\r\nFacebook menu\r\nAI Developer India\r\nProfessional dashboard\r\nAds Manag\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 3,
+      "action_type": "click",
+      "description": "a \"Facebook\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 4,
+      "action_type": "click",
+      "description": "input \"Search Facebook\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 5,
+      "action_type": "click",
+      "description": "a \"Home\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 6,
+      "action_type": "click",
+      "description": "a \"Pages\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 7,
+      "action_type": "click",
+      "description": "a \"Professional dashboard\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 8,
+      "action_type": "click",
+      "description": "a \"Ad Centre\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 9,
+      "action_type": "click",
+      "description": "a \"Reels\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 10,
+      "action_type": "click",
+      "description": "div \"Facebook menu\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 11,
+      "action_type": "click",
+      "description": "a \"Messenger\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 12,
+      "action_type": "click",
+      "description": "div \"Notifications, 4 unread\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 13,
+      "action_type": "click",
+      "description": "div \"Your profile\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 14,
+      "action_type": "click",
+      "description": "a \"AI Developer India\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 15,
+      "action_type": "click",
+      "description": "a \"Professional dashboard\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 16,
+      "action_type": "click",
+      "description": "a \"Ads Manager\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 17,
+      "action_type": "click",
+      "description": "a \"Ad Centre\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 18,
+      "action_type": "click",
+      "description": "a \"Meta Business Suite\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 19,
+      "action_type": "click",
+      "description": "div \"See more\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 20,
+      "action_type": "click",
+      "description": "a \"Meta AI\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 21,
+      "action_type": "click",
+      "description": "a \"Feeds\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 22,
+      "action_type": "click",
+      "description": "a \"Groups\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 23,
+      "action_type": "click",
+      "description": "div \"See more\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 24,
+      "action_type": "click",
+      "description": "a \"Privacy\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 25,
+      "action_type": "click",
+      "description": "a \"Terms\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 26,
+      "action_type": "click",
+      "description": "a \"Advertising\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 27,
+      "action_type": "click",
+      "description": "a \"Ad choices\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 28,
+      "action_type": "click",
+      "description": "a \"Cookies\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 29,
+      "action_type": "click",
+      "description": "div \"More\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 30,
+      "action_type": "click",
+      "description": "a \"\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 31,
+      "action_type": "click",
+      "description": "a \"AI Developer India's timeline\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 32,
+      "action_type": "click",
+      "description": "div \"What's on your mind, AI Developer India?\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 33,
+      "action_type": "click",
+      "description": "h2 \"Create post\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 34,
+      "action_type": "click",
+      "description": "div \"\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 35,
+      "action_type": "click",
+      "description": "div \"a\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 36,
+      "action_type": "click",
+      "description": "div \"ai\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 37,
+      "action_type": "click",
+      "description": "div \"ai test\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 38,
+      "action_type": "click",
+      "description": "div \"ai testi\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 39,
+      "action_type": "click",
+      "description": "div \"ai testing\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 40,
+      "action_type": "click",
+      "description": "div \"Show Background Options\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 41,
+      "action_type": "click",
+      "description": "div \"Emoji\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 42,
+      "action_type": "click",
+      "description": "div \"Add to your post\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 43,
+      "action_type": "click",
+      "description": "div \"Photo/video\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 44,
+      "action_type": "click",
+      "description": "div \"Tag people\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 45,
+      "action_type": "click",
+      "description": "div \"Live video\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 46,
+      "action_type": "click",
+      "description": "div \"Check in\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 47,
+      "action_type": "click",
+      "description": "div \"Feeling/activity\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 48,
+      "action_type": "click",
+      "description": "div \"More post options\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 49,
+      "action_type": "click",
+      "description": "div \"Next\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 50,
+      "action_type": "click",
+      "description": "div \"Back\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 51,
+      "action_type": "click",
+      "description": "div \"Post audience\r\nPublic\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 52,
+      "action_type": "click",
+      "description": "div \"Scheduling options\r\nPublish now\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 53,
+      "action_type": "click",
+      "description": "div \"Share to groups\r\nReach more people when you share your post in relevant groups.\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 54,
+      "action_type": "click",
+      "description": "div \"Monetisation\r\nEarn money on your content\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 55,
+      "action_type": "click",
+      "description": "div \"Share to story\r\nPublic \u00b7 Sharing this and future Posts.\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 56,
+      "action_type": "click",
+      "description": "div \"Boost post\r\nYou'll choose settings after you click Post.\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 57,
+      "action_type": "click",
+      "description": "input \"on\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 58,
+      "action_type": "click",
+      "description": "div \"Close\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 59,
+      "action_type": "click",
+      "description": "input \"on\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 60,
+      "action_type": "click",
+      "description": "div \"What's on your mind, AI Developer India?\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 61,
+      "action_type": "click",
+      "description": "body \"Number of unread notifications\r\n4\r\nBoost post\r\nBoost\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 62,
+      "action_type": "click",
+      "description": "body \"Number of unread notifications\r\n4\r\nBoost post\r\nAdvantage+ creative\r\nLeverage Facebook's data to automa\"",
+      "x": 0,
+      "y": 0,
+      "status": "live_vision_run",
+      "is_final_submission": false,
+      "live_vision": false,
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    }
+  ],
+  "taught_at": "2026-04-27T20:09:51.691324",
+  "total_steps": 62,
+  "automation": {
+    "enabled": false,
+    "mode": "daily",
+    "interval_minutes": 5,
+    "interval_hours": 24,
+    "daily_time": "21:00",
+    "weekly_times": {
+      "mon": "21:00",
+      "tue": "",
+      "wed": "",
+      "thu": "",
+      "fri": "",
+      "sat": "",
+      "sun": ""
+    },
+    "topics_pending": [],
+    "topics_completed": [],
+    "topic_seed": "",
+    "whatsapp_number": "",
+    "auto_generate_topics": false,
+    "auto_last_error": "",
+    "next_run_at": "",
+    "last_run_at": "",
+    "in_progress_topic": "",
+    "in_progress_day": 0,
+    "in_progress_started_at": "",
+    "scheduler_run_count": 0,
+    "media_plan": {
+      "enabled": false,
+      "campaign_length_days": 30,
+      "mode": "uploaded_30",
+      "review_required": true,
+      "image_source": "uploaded",
+      "video_source": "uploaded",
+      "batch_size": 7,
+      "platforms": [
+        "instagram"
+      ],
+      "topic_seed": "",
+      "industry": ""
+    },
+    "campaign_days": [
+      {
+        "day_index": 1,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 2,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 3,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 4,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 5,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 6,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 7,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 8,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 9,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 10,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 11,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 12,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 13,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 14,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 15,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 16,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 17,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 18,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 19,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 20,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 21,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 22,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 23,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 24,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 25,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 26,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 27,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 28,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 29,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      },
+      {
+        "day_index": 30,
+        "topic": "",
+        "caption": "",
+        "media_type": "image",
+        "image_asset_id": "",
+        "video_asset_id": "",
+        "status": "draft",
+        "source_meta": {
+          "image": "",
+          "video": ""
+        },
+        "review": {
+          "status": "pending",
+          "reviewed_at": "",
+          "notes": ""
+        }
+      }
+    ]
+  },
+  "version": "2.1"
+}

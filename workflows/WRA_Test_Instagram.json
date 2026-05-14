@@ -1,0 +1,140 @@
+{
+  "workflow_name": "WRA_Test_Instagram",
+  "taught_at": "2026-04-28T22:30:00Z",
+  "total_steps": 10,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "open_chrome",
+      "description": "Open Google Chrome",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 2,
+      "action_type": "wait",
+      "description": "Wait 3s",
+      "wait_seconds": 3,
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 3,
+      "action_type": "type",
+      "description": "file:///Users/nandagiriaditya/GEMINI/Gemini/LIVE/autonomous-web-agency/wra_test/instagram.html",
+      "type_text": "file:///Users/nandagiriaditya/GEMINI/Gemini/LIVE/autonomous-web-agency/wra_test/instagram.html",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 4,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 5,
+      "action_type": "wait",
+      "description": "Wait 2s",
+      "wait_seconds": 2,
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 6,
+      "action_type": "press_tab",
+      "description": "Press Tab x8",
+      "tab_count": 8,
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "focus_target": {
+        "tagName": "button",
+        "text": "Create",
+        "id": "",
+        "className": "",
+        "role": "",
+        "anchor_quality": "MEDIUM"
+      },
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 7,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 8,
+      "action_type": "press_tab",
+      "description": "Press Tab x9",
+      "tab_count": 9,
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "focus_target": {
+        "tagName": "button",
+        "text": "Share",
+        "id": "",
+        "className": "",
+        "role": "",
+        "anchor_quality": "MEDIUM"
+      },
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 9,
+      "action_type": "press_enter",
+      "description": "Press Enter key",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 10,
+      "action_type": "wait",
+      "description": "Wait 2s",
+      "wait_seconds": 2,
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    }
+  ],
+  "version": "2.1"
+}

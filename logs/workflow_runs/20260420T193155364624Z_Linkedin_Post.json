@@ -1,0 +1,251 @@
+{
+  "audited_at": "2026-04-20T19:31:55.364778Z",
+  "workflow_name": "Linkedin_Post",
+  "dry_run": false,
+  "total_steps": 30,
+  "ok_steps": 30,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_chrome",
+      "status": "ok",
+      "started_at": "2026-04-20T19:29:26.509513Z",
+      "finished_at": "2026-04-20T19:29:30.644453Z",
+      "duration_ms": 4134
+    },
+    {
+      "step": 2,
+      "action": "type",
+      "status": "ok",
+      "started_at": "2026-04-20T19:29:30.644574Z",
+      "finished_at": "2026-04-20T19:29:34.660677Z",
+      "duration_ms": 4016
+    },
+    {
+      "step": 3,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-20T19:29:34.660772Z",
+      "finished_at": "2026-04-20T19:29:37.698917Z",
+      "duration_ms": 3038
+    },
+    {
+      "step": 4,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:29:37.698946Z",
+      "finished_at": "2026-04-20T19:29:54.668261Z",
+      "duration_ms": 16969
+    },
+    {
+      "step": 5,
+      "action": "maximize",
+      "status": "ok",
+      "started_at": "2026-04-20T19:29:54.668379Z",
+      "finished_at": "2026-04-20T19:29:56.603617Z",
+      "duration_ms": 1935
+    },
+    {
+      "step": 6,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-20T19:29:56.603653Z",
+      "finished_at": "2026-04-20T19:29:59.509234Z",
+      "duration_ms": 2905
+    },
+    {
+      "step": 7,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-20T19:29:59.509309Z",
+      "finished_at": "2026-04-20T19:30:02.541479Z",
+      "duration_ms": 3032
+    },
+    {
+      "step": 8,
+      "action": "ai_type",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:02.541553Z",
+      "finished_at": "2026-04-20T19:30:09.904095Z",
+      "duration_ms": 7362
+    },
+    {
+      "step": 9,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:09.904263Z",
+      "finished_at": "2026-04-20T19:30:12.197751Z",
+      "duration_ms": 2293
+    },
+    {
+      "step": 10,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:12.197829Z",
+      "finished_at": "2026-04-20T19:30:15.237308Z",
+      "duration_ms": 3039
+    },
+    {
+      "step": 11,
+      "action": "close_chrome",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:15.237393Z",
+      "finished_at": "2026-04-20T19:30:17.847171Z",
+      "duration_ms": 2609
+    },
+    {
+      "step": 12,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:17.847337Z",
+      "finished_at": "2026-04-20T19:30:24.679039Z",
+      "duration_ms": 6831
+    },
+    {
+      "step": 13,
+      "action": "open_chrome",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:24.679121Z",
+      "finished_at": "2026-04-20T19:30:28.818085Z",
+      "duration_ms": 4138
+    },
+    {
+      "step": 14,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:28.818241Z",
+      "finished_at": "2026-04-20T19:30:35.668052Z",
+      "duration_ms": 6849
+    },
+    {
+      "step": 15,
+      "action": "type",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:35.668138Z",
+      "finished_at": "2026-04-20T19:30:40.461046Z",
+      "duration_ms": 4792
+    },
+    {
+      "step": 16,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:40.461175Z",
+      "finished_at": "2026-04-20T19:30:43.498358Z",
+      "duration_ms": 3037
+    },
+    {
+      "step": 17,
+      "action": "maximize",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:43.498441Z",
+      "finished_at": "2026-04-20T19:30:45.429857Z",
+      "duration_ms": 1931
+    },
+    {
+      "step": 18,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:45.430250Z",
+      "finished_at": "2026-04-20T19:30:52.260188Z",
+      "duration_ms": 6829
+    },
+    {
+      "step": 19,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:52.260277Z",
+      "finished_at": "2026-04-20T19:30:55.250366Z",
+      "duration_ms": 2990
+    },
+    {
+      "step": 20,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:30:55.250514Z",
+      "finished_at": "2026-04-20T19:31:02.096036Z",
+      "duration_ms": 6845
+    },
+    {
+      "step": 21,
+      "action": "type_whatsapp_number",
+      "status": "ok",
+      "started_at": "2026-04-20T19:31:02.096121Z",
+      "finished_at": "2026-04-20T19:31:06.875798Z",
+      "duration_ms": 4779
+    },
+    {
+      "step": 22,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:31:06.875888Z",
+      "finished_at": "2026-04-20T19:31:13.717776Z",
+      "duration_ms": 6841
+    },
+    {
+      "step": 23,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-20T19:31:13.717853Z",
+      "finished_at": "2026-04-20T19:31:16.759736Z",
+      "duration_ms": 3041
+    },
+    {
+      "step": 24,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:31:16.759765Z",
+      "finished_at": "2026-04-20T19:31:23.602034Z",
+      "duration_ms": 6842
+    },
+    {
+      "step": 25,
+      "action": "type_completion_message",
+      "status": "ok",
+      "started_at": "2026-04-20T19:31:23.602120Z",
+      "finished_at": "2026-04-20T19:31:28.318203Z",
+      "duration_ms": 4716
+    },
+    {
+      "step": 26,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:31:28.318337Z",
+      "finished_at": "2026-04-20T19:31:35.111804Z",
+      "duration_ms": 6793
+    },
+    {
+      "step": 27,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-20T19:31:35.111883Z",
+      "finished_at": "2026-04-20T19:31:38.060902Z",
+      "duration_ms": 2949
+    },
+    {
+      "step": 28,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:31:38.060948Z",
+      "finished_at": "2026-04-20T19:31:44.793532Z",
+      "duration_ms": 6732
+    },
+    {
+      "step": 29,
+      "action": "close_chrome",
+      "status": "ok",
+      "started_at": "2026-04-20T19:31:44.793615Z",
+      "finished_at": "2026-04-20T19:31:47.386873Z",
+      "duration_ms": 2593
+    },
+    {
+      "step": 30,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-20T19:31:47.387000Z",
+      "finished_at": "2026-04-20T19:31:54.213894Z",
+      "duration_ms": 6826
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "workflow_name": "WRA_Test_Facebook",
+  "taught_at": "2026-04-28T22:40:00Z",
+  "total_steps": 4,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "open_url",
+      "url": "file:///Users/nandagiriaditya/GEMINI/Gemini/LIVE/autonomous-web-agency/wra_test/facebook.html?reload=true",
+      "description": "Open Facebook Test Page",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 2,
+      "action_type": "wait",
+      "description": "Wait 2s",
+      "wait_seconds": 2,
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 3,
+      "action_type": "press_tab",
+      "description": "Press Tab with healing",
+      "tab_count": 31,
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "focus_target": {
+        "tagName": "BUTTON",
+        "text": "\u270f\ufe0f What's on your mind? \u2190 TAB 31",
+        "anchor_quality": "MEDIUM"
+      },
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 4,
+      "action_type": "press_enter",
+      "description": "Press Enter to open compose box",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    }
+  ],
+  "version": "2.1"
+}

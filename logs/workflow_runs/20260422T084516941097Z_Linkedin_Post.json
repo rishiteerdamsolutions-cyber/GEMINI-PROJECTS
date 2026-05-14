@@ -1,0 +1,116 @@
+{
+  "audited_at": "2026-04-22T08:45:16.941187Z",
+  "workflow_name": "Linkedin_Post",
+  "dry_run": false,
+  "total_steps": 13,
+  "ok_steps": 12,
+  "error_steps": 1,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_chrome",
+      "status": "ok",
+      "started_at": "2026-04-22T08:44:15.227689Z",
+      "finished_at": "2026-04-22T08:44:19.312737Z",
+      "duration_ms": 4085
+    },
+    {
+      "step": 2,
+      "action": "type",
+      "status": "ok",
+      "started_at": "2026-04-22T08:44:19.312844Z",
+      "finished_at": "2026-04-22T08:44:23.254136Z",
+      "duration_ms": 3941
+    },
+    {
+      "step": 3,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-22T08:44:23.254209Z",
+      "finished_at": "2026-04-22T08:44:26.280178Z",
+      "duration_ms": 3025
+    },
+    {
+      "step": 4,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-22T08:44:26.280210Z",
+      "finished_at": "2026-04-22T08:44:43.283702Z",
+      "duration_ms": 17003
+    },
+    {
+      "step": 5,
+      "action": "maximize",
+      "status": "ok",
+      "started_at": "2026-04-22T08:44:43.283786Z",
+      "finished_at": "2026-04-22T08:44:45.211464Z",
+      "duration_ms": 1927
+    },
+    {
+      "step": 6,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-22T08:44:45.211522Z",
+      "finished_at": "2026-04-22T08:44:48.118515Z",
+      "duration_ms": 2906
+    },
+    {
+      "step": 7,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-22T08:44:48.118596Z",
+      "finished_at": "2026-04-22T08:44:51.151616Z",
+      "duration_ms": 3033
+    },
+    {
+      "step": 8,
+      "action": "ai_type",
+      "status": "error",
+      "started_at": "2026-04-22T08:44:51.151698Z",
+      "finished_at": "2026-04-22T08:44:56.964496Z",
+      "duration_ms": 5812,
+      "error": "Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}"
+    },
+    {
+      "step": 9,
+      "action": "press_tab",
+      "status": "ok",
+      "started_at": "2026-04-22T08:44:56.964579Z",
+      "finished_at": "2026-04-22T08:44:59.267188Z",
+      "duration_ms": 2302
+    },
+    {
+      "step": 10,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-22T08:44:59.267244Z",
+      "finished_at": "2026-04-22T08:45:02.299388Z",
+      "duration_ms": 3032
+    },
+    {
+      "step": 11,
+      "action": "close_chrome",
+      "status": "ok",
+      "started_at": "2026-04-22T08:45:02.299452Z",
+      "finished_at": "2026-04-22T08:45:04.892271Z",
+      "duration_ms": 2592
+    },
+    {
+      "step": 12,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-22T08:45:04.892446Z",
+      "finished_at": "2026-04-22T08:45:11.714496Z",
+      "duration_ms": 6822
+    },
+    {
+      "step": 13,
+      "action": "open_chrome",
+      "status": "ok",
+      "started_at": "2026-04-22T08:45:11.714565Z",
+      "finished_at": "2026-04-22T08:45:15.796525Z",
+      "duration_ms": 4081
+    }
+  ]
+}

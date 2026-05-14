@@ -1,0 +1,12 @@
+{
+  "report_id": "d745e285",
+  "timestamp": "2026-04-30 23:19:35",
+  "machine_id": "7f36d49b78844df4",
+  "trigger": "engine_exception",
+  "step": 0,
+  "expected": {},
+  "actual": {},
+  "drift_map": [],
+  "extra_notes": "PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.",
+  "os": "Darwin"
+}

@@ -1,0 +1,16 @@
+{
+  "audited_at": "2026-04-17T18:24:32.809068Z",
+  "workflow_name": "smoke_upload2",
+  "dry_run": true,
+  "total_steps": 1,
+  "ok_steps": 1,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "upload",
+      "status": "dry_run"
+    }
+  ]
+}

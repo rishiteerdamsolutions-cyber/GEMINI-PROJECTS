@@ -1,0 +1,85 @@
+{
+  "slug": "Social_Media_Package",
+  "display_name": "Social_Media_Package",
+  "children": [
+    "Facebook_Post",
+    "Instagram_Post",
+    "Linkedin_Post",
+    "Status_Whatsapp_Media",
+    "Status_Whatsapp_Text",
+    "X_post"
+  ],
+  "notify_same_for_all_flows": false,
+  "notify_number": "",
+  "notify_numbers_by_flow": {
+    "Facebook_Post": "919505009699",
+    "Instagram_Post": "919966691663",
+    "Linkedin_Post": "919505009699",
+    "Status_Whatsapp_Media": "919966691663",
+    "Status_Whatsapp_Text": "919966691663",
+    "X_post": "919505009699"
+  },
+  "schedule": {
+    "enabled": true,
+    "mode": "daily",
+    "interval_minutes": 5,
+    "interval_hours": 24,
+    "daily_time": "21:00",
+    "weekly_times": {
+      "mon": "",
+      "tue": "",
+      "wed": "",
+      "thu": "",
+      "fri": "",
+      "sat": "",
+      "sun": ""
+    }
+  },
+  "scheduler_run_count": 0,
+  "last_run_at": "2026-04-22T11:17:29.170778Z",
+  "next_run_at": "2026-04-22T21:00:00",
+  "last_run_results": [
+    {
+      "child": "Facebook_Post",
+      "status": "ok",
+      "started_at": "2026-04-22T11:00:34.756382Z",
+      "finished_at": "2026-04-22T11:03:45.725865Z",
+      "error": ""
+    },
+    {
+      "child": "Instagram_Post",
+      "status": "ok",
+      "started_at": "2026-04-22T11:03:45.725883Z",
+      "finished_at": "2026-04-22T11:06:27.651683Z",
+      "error": ""
+    },
+    {
+      "child": "Linkedin_Post",
+      "status": "ok",
+      "started_at": "2026-04-22T11:06:27.651709Z",
+      "finished_at": "2026-04-22T11:08:55.893916Z",
+      "error": ""
+    },
+    {
+      "child": "Status_Whatsapp_Media",
+      "status": "ok",
+      "started_at": "2026-04-22T11:08:55.893971Z",
+      "finished_at": "2026-04-22T11:11:56.759012Z",
+      "error": ""
+    },
+    {
+      "child": "Status_Whatsapp_Text",
+      "status": "ok",
+      "started_at": "2026-04-22T11:11:56.759048Z",
+      "finished_at": "2026-04-22T11:14:45.565731Z",
+      "error": ""
+    },
+    {
+      "child": "X_post",
+      "status": "ok",
+      "started_at": "2026-04-22T11:14:45.565764Z",
+      "finished_at": "2026-04-22T11:17:29.170325Z",
+      "error": ""
+    }
+  ]
+}

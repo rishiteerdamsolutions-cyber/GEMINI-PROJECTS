@@ -1,0 +1,16 @@
+{
+  "audited_at": "2026-04-14T19:25:06.078504Z",
+  "workflow_name": "Cursor",
+  "dry_run": false,
+  "total_steps": 1,
+  "ok_steps": 1,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_cursor",
+      "status": "ok"
+    }
+  ]
+}

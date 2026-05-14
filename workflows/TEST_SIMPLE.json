@@ -1,0 +1,18 @@
+
+{
+  "workflow_name": "TEST_SIMPLE",
+  "version": "2.1",
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "wait",
+      "duration": 1.0,
+      "description": "Just wait"
+    },
+    {
+      "step": 2,
+      "action_type": "press_home",
+      "description": "Press Home"
+    }
+  ]
+}

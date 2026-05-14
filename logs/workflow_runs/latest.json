@@ -1,0 +1,44 @@
+{
+  "audited_at": "2026-04-28T18:49:01.622889Z",
+  "workflow_name": "WRA_Test_Facebook",
+  "dry_run": false,
+  "total_steps": 4,
+  "ok_steps": 3,
+  "error_steps": 1,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_url",
+      "status": "ok",
+      "started_at": "2026-04-28T18:48:27.850951Z",
+      "finished_at": "2026-04-28T18:48:30.611625Z",
+      "duration_ms": 2760
+    },
+    {
+      "step": 2,
+      "action": "wait",
+      "status": "ok",
+      "started_at": "2026-04-28T18:48:30.611672Z",
+      "finished_at": "2026-04-28T18:48:34.370332Z",
+      "duration_ms": 3758
+    },
+    {
+      "step": 3,
+      "action": "press_tab",
+      "status": "error",
+      "started_at": "2026-04-28T18:48:34.370410Z",
+      "finished_at": "2026-04-28T18:48:57.484247Z",
+      "duration_ms": 23113,
+      "error": "\ud83c\udf40 Lucky Auto-Heal Failed: Could not locate target element within 46 extra tabs. Workflow paused to preserve typed draft."
+    },
+    {
+      "step": 4,
+      "action": "press_enter",
+      "status": "ok",
+      "started_at": "2026-04-28T18:48:57.484296Z",
+      "finished_at": "2026-04-28T18:49:00.485193Z",
+      "duration_ms": 3000
+    }
+  ]
+}

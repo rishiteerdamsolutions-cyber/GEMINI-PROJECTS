@@ -1,0 +1,20 @@
+{
+  "audited_at": "2026-04-20T07:34:58.187711Z",
+  "workflow_name": "zz_stop_verify",
+  "dry_run": false,
+  "total_steps": 1,
+  "ok_steps": 0,
+  "error_steps": 1,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "wait",
+      "status": "error",
+      "started_at": "2026-04-20T07:34:45.856769Z",
+      "finished_at": "2026-04-20T07:34:57.041127Z",
+      "duration_ms": 11184,
+      "error": "Run stopped by user"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "audited_at": "2026-04-19T09:59:23.102355Z",
+  "workflow_name": "First_Project1",
+  "dry_run": false,
+  "total_steps": 26,
+  "ok_steps": 26,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_chrome",
+      "status": "ok"
+    },
+    {
+      "step": 2,
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step": 3,
+      "action": "press_enter",
+      "status": "ok"
+    },
+    {
+      "step": 4,
+      "action": "maximize",
+      "status": "ok"
+    },
+    {
+      "step": 5,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 6,
+      "action": "press_tab",
+      "status": "ok"
+    },
+    {
+      "step": 7,
+      "action": "press_enter",
+      "status": "ok"
+    },
+    {
+      "step": 8,
+      "action": "type_project_name",
+      "status": "ok"
+    },
+    {
+      "step": 9,
+      "action": "press_enter",
+      "status": "ok"
+    },
+    {
+      "step": 10,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 11,
+      "action": "press_tab",
+      "status": "ok"
+    },
+    {
+      "step": 12,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 13,
+      "action": "press_tab",
+      "status": "ok"
+    },
+    {
+      "step": 14,
+      "action": "copy",
+      "status": "ok"
+    },
+    {
+      "step": 15,
+      "action": "open_cursor",
+      "status": "ok"
+    },
+    {
+      "step": 16,
+      "action": "hotkey",
+      "status": "ok"
+    },
+    {
+      "step": 17,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 18,
+      "action": "hotkey",
+      "status": "ok"
+    },
+    {
+      "step": 19,
+      "action": "press_space",
+      "status": "ok"
+    },
+    {
+      "step": 20,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 21,
+      "action": "type_project_name",
+      "status": "ok"
+    },
+    {
+      "step": 22,
+      "action": "press_enter",
+      "status": "ok"
+    },
+    {
+      "step": 23,
+      "action": "paste",
+      "status": "ok"
+    },
+    {
+      "step": 24,
+      "action": "press_space",
+      "status": "ok"
+    },
+    {
+      "step": 25,
+      "action": "type",
+      "status": "ok"
+    },
+    {
+      "step": 26,
+      "action": "press_enter",
+      "status": "ok"
+    }
+  ]
+}

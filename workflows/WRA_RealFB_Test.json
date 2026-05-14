@@ -1,0 +1,90 @@
+{
+  "workflow_name": "WRA_RealFB_Test",
+  "taught_at": "2026-04-28T22:50:00Z",
+  "total_steps": 7,
+  "steps": [
+    {
+      "step": 1,
+      "action_type": "wait",
+      "description": "Wait 3s \u2014 Focus Chrome on Facebook home feed now!",
+      "wait_seconds": 3,
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 2,
+      "action_type": "maximize",
+      "description": "Maximize active window",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 3,
+      "action_type": "wait",
+      "description": "Wait 2s",
+      "wait_seconds": 2,
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 4,
+      "action_type": "press_tab",
+      "description": "Press Tab x31",
+      "tab_count": 31,
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 5,
+      "action_type": "press_enter",
+      "description": "Press Enter key \u2014 should open compose box",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 6,
+      "action_type": "wait",
+      "description": "Wait 2s \u2014 check if compose box opened",
+      "wait_seconds": 2,
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    },
+    {
+      "step": 7,
+      "action_type": "ai_type",
+      "description": "AI: Write a test post",
+      "ai_prompt": "Write a 2-line Facebook post about testing automation systems. Keep it under 30 words. End with #CusearTest",
+      "x": 0,
+      "y": 0,
+      "status": "saved",
+      "is_checkpoint": false,
+      "checkpoint_name": null,
+      "alternate_path": []
+    }
+  ],
+  "version": "2.1"
+}

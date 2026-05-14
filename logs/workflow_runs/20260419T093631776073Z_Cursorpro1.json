@@ -1,0 +1,76 @@
+{
+  "audited_at": "2026-04-19T09:36:31.776321Z",
+  "workflow_name": "Cursorpro1",
+  "dry_run": false,
+  "total_steps": 13,
+  "ok_steps": 13,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_cursor",
+      "status": "ok"
+    },
+    {
+      "step": 2,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 3,
+      "action": "hotkey",
+      "status": "ok"
+    },
+    {
+      "step": 4,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 5,
+      "action": "hotkey",
+      "status": "ok"
+    },
+    {
+      "step": 6,
+      "action": "press_space",
+      "status": "ok"
+    },
+    {
+      "step": 7,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 8,
+      "action": "type_project_name",
+      "status": "ok"
+    },
+    {
+      "step": 9,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 10,
+      "action": "press_enter",
+      "status": "ok"
+    },
+    {
+      "step": 11,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 12,
+      "action": "paste",
+      "status": "ok"
+    },
+    {
+      "step": 13,
+      "action": "press_enter",
+      "status": "ok"
+    }
+  ]
+}

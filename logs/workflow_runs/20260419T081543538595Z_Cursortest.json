@@ -1,0 +1,71 @@
+{
+  "audited_at": "2026-04-19T08:15:43.539105Z",
+  "workflow_name": "Cursortest",
+  "dry_run": false,
+  "total_steps": 12,
+  "ok_steps": 12,
+  "error_steps": 0,
+  "error": "",
+  "steps": [
+    {
+      "step": 1,
+      "action": "open_cursor",
+      "status": "ok"
+    },
+    {
+      "step": 2,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 3,
+      "action": "hotkey",
+      "status": "ok"
+    },
+    {
+      "step": 4,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 5,
+      "action": "hotkey",
+      "status": "ok"
+    },
+    {
+      "step": 6,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 7,
+      "action": "type_project_name",
+      "status": "ok"
+    },
+    {
+      "step": 8,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 9,
+      "action": "press_enter",
+      "status": "ok"
+    },
+    {
+      "step": 10,
+      "action": "wait",
+      "status": "ok"
+    },
+    {
+      "step": 11,
+      "action": "paste",
+      "status": "ok"
+    },
+    {
+      "step": 12,
+      "action": "press_enter",
+      "status": "ok"
+    }
+  ]
+}
